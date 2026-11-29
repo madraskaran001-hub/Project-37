@@ -284,6 +284,45 @@
     "discovered_at": "2026-11-28T03:50:27.720296+00:00"
   },
   {
+    "id": "ANDA218486-1",
+    "application_number": "ANDA218486",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "500MG"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "1GM"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "UMEDICA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-11-29T03:53:17.448306+00:00"
+  },
+  {
     "id": "ANDA217395-1",
     "application_number": "ANDA217395",
     "products": [
