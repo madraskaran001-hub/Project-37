@@ -323,6 +323,46 @@
     "discovered_at": "2026-11-29T03:53:17.448306+00:00"
   },
   {
+    "id": "ANDA214700-1",
+    "application_number": "ANDA214700",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "DR REDDYS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-11-30T04:01:55.464320+00:00"
+  },
+  {
     "id": "ANDA217395-1",
     "application_number": "ANDA217395",
     "products": [
@@ -484,6 +524,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-28T03:50:27.720296+00:00"
+  },
+  {
+    "id": "ANDA219442-2",
+    "application_number": "ANDA219442",
+    "products": [
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 11MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 22MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261123",
+    "sponsor": "BIOCON PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-11-30T04:01:55.464320+00:00"
   },
   {
     "id": "ANDA216270-1",
@@ -3412,6 +3483,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA219442-1",
+    "application_number": "ANDA219442",
+    "products": [
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 11MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 22MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20251117",
+    "sponsor": "BIOCON PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-11-30T04:01:55.464320+00:00"
   },
   {
     "id": "BLA761450-1",
