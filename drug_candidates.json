@@ -363,6 +363,372 @@
     "discovered_at": "2026-11-30T04:01:55.464320+00:00"
   },
   {
+    "id": "ANDA214433-1",
+    "application_number": "ANDA214433",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "LUPIN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA214784-1",
+    "application_number": "ANDA214784",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "AJANTA PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA216057-1",
+    "application_number": "ANDA216057",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "LAURUS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA216919-1",
+    "application_number": "ANDA216919",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "MANKIND PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA216086-1",
+    "application_number": "ANDA216086",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "MSN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA214859-1",
+    "application_number": "ANDA214859",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+            "strength": "1000MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "500MG"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "1GM"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "AUROBINDO PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA212546-1",
+    "application_number": "ANDA212546",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "500MG"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "1GM"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "LUPIN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA220389-1",
+    "application_number": "ANDA220389",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "500MG"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "1GM"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "HARMAN FINOCHEM",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA212952-1",
+    "application_number": "ANDA212952",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "AUROBINDO PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "ANDA217395-1",
     "application_number": "ANDA217395",
     "products": [
@@ -555,6 +921,85 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-30T04:01:55.464320+00:00"
+  },
+  {
+    "id": "ANDA220279-1",
+    "application_number": "ANDA220279",
+    "products": [
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "1GM"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "1GM"
+          },
+          {
+            "name": "SITAGLIPTIN PHOSPHATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261123",
+    "sponsor": "AUROBINDO PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA220370-1",
+    "application_number": "ANDA220370",
+    "products": [
+      {
+        "brand_name": "VERAPAMIL HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "VERAPAMIL HYDROCHLORIDE",
+            "strength": "240MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "VERAPAMIL HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "VERAPAMIL HYDROCHLORIDE",
+            "strength": "120MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "VERAPAMIL HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "VERAPAMIL HYDROCHLORIDE",
+            "strength": "180MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261123",
+    "sponsor": "AJANTA PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "ANDA216270-1",
@@ -946,6 +1391,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "ANDA216476-1",
+    "application_number": "ANDA216476",
+    "products": [
+      {
+        "brand_name": "LIRAGLUTIDE",
+        "active_ingredients": [
+          {
+            "name": "LIRAGLUTIDE",
+            "strength": "18MG/3ML (6MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261116",
+    "sponsor": "SUN PHARM",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "BLA761488-1",
@@ -3777,6 +4244,46 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA209543-1",
+    "application_number": "ANDA209543",
+    "products": [
+      {
+        "brand_name": "BOSUTINIB MONOHYDRATE",
+        "active_ingredients": [
+          {
+            "name": "BOSUTINIB MONOHYDRATE",
+            "strength": "EQ 500MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "BOSUTINIB MONOHYDRATE",
+        "active_ingredients": [
+          {
+            "name": "BOSUTINIB MONOHYDRATE",
+            "strength": "EQ 400MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "BOSUTINIB MONOHYDRATE",
+        "active_ingredients": [
+          {
+            "name": "BOSUTINIB MONOHYDRATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250523",
+    "sponsor": "ALEMBIC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "ANDA216633-1",
     "application_number": "ANDA216633",
     "products": [
@@ -4539,6 +5046,112 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA218591-1",
+    "application_number": "NDA218591",
+    "products": [
+      {
+        "brand_name": "ENTRESTO SPRINKLE",
+        "active_ingredients": [
+          {
+            "name": "SACUBITRIL",
+            "strength": "6MG"
+          },
+          {
+            "name": "VALSARTAN",
+            "strength": "6MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ENTRESTO SPRINKLE",
+        "active_ingredients": [
+          {
+            "name": "SACUBITRIL",
+            "strength": "15MG"
+          },
+          {
+            "name": "VALSARTAN",
+            "strength": "16MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240412",
+    "sponsor": "NOVARTIS",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "NDA218160-1",
+    "application_number": "NDA218160",
+    "products": [
+      {
+        "brand_name": "RETEVMO",
+        "active_ingredients": [
+          {
+            "name": "SELPERCATINIB",
+            "strength": "40MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RETEVMO",
+        "active_ingredients": [
+          {
+            "name": "SELPERCATINIB",
+            "strength": "120MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RETEVMO",
+        "active_ingredients": [
+          {
+            "name": "SELPERCATINIB",
+            "strength": "40MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RETEVMO",
+        "active_ingredients": [
+          {
+            "name": "SELPERCATINIB",
+            "strength": "80MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RETEVMO",
+        "active_ingredients": [
+          {
+            "name": "SELPERCATINIB",
+            "strength": "160MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RETEVMO",
+        "active_ingredients": [
+          {
+            "name": "SELPERCATINIB",
+            "strength": "80MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240410",
+    "sponsor": "ELI LILLY AND CO",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "NDA217439-1",
     "application_number": "NDA217439",
     "products": [
@@ -4635,6 +5248,104 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA210091-1",
+    "application_number": "ANDA210091",
+    "products": [
+      {
+        "brand_name": "APIXABAN",
+        "active_ingredients": [
+          {
+            "name": "APIXABAN",
+            "strength": "5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "APIXABAN",
+        "active_ingredients": [
+          {
+            "name": "APIXABAN",
+            "strength": "2.5MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240216",
+    "sponsor": "APOTEX",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "ANDA218194-1",
+    "application_number": "ANDA218194",
+    "products": [
+      {
+        "brand_name": "ISOTRETINOIN",
+        "active_ingredients": [
+          {
+            "name": "ISOTRETINOIN",
+            "strength": "35MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ISOTRETINOIN",
+        "active_ingredients": [
+          {
+            "name": "ISOTRETINOIN",
+            "strength": "25MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ISOTRETINOIN",
+        "active_ingredients": [
+          {
+            "name": "ISOTRETINOIN",
+            "strength": "10MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ISOTRETINOIN",
+        "active_ingredients": [
+          {
+            "name": "ISOTRETINOIN",
+            "strength": "40MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ISOTRETINOIN",
+        "active_ingredients": [
+          {
+            "name": "ISOTRETINOIN",
+            "strength": "30MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ISOTRETINOIN",
+        "active_ingredients": [
+          {
+            "name": "ISOTRETINOIN",
+            "strength": "20MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240129",
+    "sponsor": "AUROBINDO PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "ANDA217682-1",
@@ -5270,6 +5981,64 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA211452-1",
+    "application_number": "ANDA211452",
+    "products": [
+      {
+        "brand_name": "MORPHINE SULFATE",
+        "active_ingredients": [
+          {
+            "name": "MORPHINE SULFATE",
+            "strength": "15MG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "MORPHINE SULFATE",
+        "active_ingredients": [
+          {
+            "name": "MORPHINE SULFATE",
+            "strength": "8MG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "MORPHINE SULFATE",
+        "active_ingredients": [
+          {
+            "name": "MORPHINE SULFATE",
+            "strength": "2MG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "MORPHINE SULFATE",
+        "active_ingredients": [
+          {
+            "name": "MORPHINE SULFATE",
+            "strength": "10MG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "MORPHINE SULFATE",
+        "active_ingredients": [
+          {
+            "name": "MORPHINE SULFATE",
+            "strength": "4MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230112",
+    "sponsor": "HIKMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "NDA214860-1",
     "application_number": "NDA214860",
     "products": [
@@ -5608,6 +6377,55 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-19T03:51:55.543094+00:00"
+  },
+  {
+    "id": "ANDA204921-1",
+    "application_number": "ANDA204921",
+    "products": [
+      {
+        "brand_name": "LACOSAMIDE",
+        "active_ingredients": [
+          {
+            "name": "LACOSAMIDE",
+            "strength": "150MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LACOSAMIDE",
+        "active_ingredients": [
+          {
+            "name": "LACOSAMIDE",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LACOSAMIDE",
+        "active_ingredients": [
+          {
+            "name": "LACOSAMIDE",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LACOSAMIDE",
+        "active_ingredients": [
+          {
+            "name": "LACOSAMIDE",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220317",
+    "sponsor": "MSN LABS PVT LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "BLA761082-1",
@@ -6205,6 +7023,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA213571-1",
+    "application_number": "ANDA213571",
+    "products": [
+      {
+        "brand_name": "ISOTRETINOIN",
+        "active_ingredients": [
+          {
+            "name": "ISOTRETINOIN",
+            "strength": "40MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210412",
+    "sponsor": "UPSHER SMITH LABS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "ANDA205063-1",
     "application_number": "ANDA205063",
     "products": [
@@ -6310,6 +7150,67 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
+  },
+  {
+    "id": "NDA212887-1",
+    "application_number": "NDA212887",
+    "products": [
+      {
+        "brand_name": "VOCABRIA",
+        "active_ingredients": [
+          {
+            "name": "CABOTEGRAVIR SODIUM",
+            "strength": "EQ 30MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210121",
+    "sponsor": "VIIV HLTHCARE",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "NDA212888-1",
+    "application_number": "NDA212888",
+    "products": [
+      {
+        "brand_name": "CABENUVA KIT",
+        "active_ingredients": [
+          {
+            "name": "CABOTEGRAVIR",
+            "strength": "400MG/2ML (200MG/ML)"
+          },
+          {
+            "name": "RILPIVIRINE",
+            "strength": "600MG/2ML (300MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "CABENUVA KIT",
+        "active_ingredients": [
+          {
+            "name": "CABOTEGRAVIR",
+            "strength": "600MG/3ML (200MG/ML)"
+          },
+          {
+            "name": "RILPIVIRINE",
+            "strength": "900MG/3ML (300MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210121",
+    "sponsor": "VIIV HLTHCARE",
+    "classification": "Type 1 - New Molecular Entity and Type 4 - New Combination",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "ANDA213344-1",
@@ -6746,6 +7647,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "ANDA211099-1",
+    "application_number": "ANDA211099",
+    "products": [
+      {
+        "brand_name": "VORICONAZOLE",
+        "active_ingredients": [
+          {
+            "name": "VORICONAZOLE",
+            "strength": "200MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200331",
+    "sponsor": "GLAND",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "NDA211039-1",
     "application_number": "NDA211039",
     "products": [
@@ -6961,6 +7884,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-27T03:54:53.363710+00:00"
+  },
+  {
+    "id": "ANDA210476-1",
+    "application_number": "ANDA210476",
+    "products": [
+      {
+        "brand_name": "FENOFIBRATE",
+        "active_ingredients": [
+          {
+            "name": "FENOFIBRATE",
+            "strength": "48MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "FENOFIBRATE",
+        "active_ingredients": [
+          {
+            "name": "FENOFIBRATE",
+            "strength": "145MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190809",
+    "sponsor": "ALEMBIC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "NDA210557-1",
@@ -8241,6 +9195,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "ANDA207239-1",
+    "application_number": "ANDA207239",
+    "products": [
+      {
+        "brand_name": "TRANEXAMIC ACID",
+        "active_ingredients": [
+          {
+            "name": "TRANEXAMIC ACID",
+            "strength": "100MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20170213",
+    "sponsor": "GLAND",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "NDA208464-1",
     "application_number": "NDA208464",
     "products": [
@@ -8526,6 +9502,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "NDA208692-1",
+    "application_number": "NDA208692",
+    "products": [
+      {
+        "brand_name": "CABOMETYX",
+        "active_ingredients": [
+          {
+            "name": "CABOZANTINIB S-MALATE",
+            "strength": "EQ 60MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "CABOMETYX",
+        "active_ingredients": [
+          {
+            "name": "CABOZANTINIB S-MALATE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "CABOMETYX",
+        "active_ingredients": [
+          {
+            "name": "CABOZANTINIB S-MALATE",
+            "strength": "EQ 40MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160425",
+    "sponsor": "EXELIXIS INC",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "NDA208215-1",
@@ -9220,6 +10236,28 @@
     "discovered_at": "2026-11-18T03:50:12.693255+00:00"
   },
   {
+    "id": "NDA203441-1",
+    "application_number": "NDA203441",
+    "products": [
+      {
+        "brand_name": "GATTEX KIT",
+        "active_ingredients": [
+          {
+            "name": "TEDUGLUTIDE",
+            "strength": "5MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20121221",
+    "sponsor": "TAKEDA PHARMS USA",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "NDA204200-1",
     "application_number": "NDA204200",
     "products": [
@@ -9262,6 +10300,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-18T03:50:12.693255+00:00"
+  },
+  {
+    "id": "NDA203756-1",
+    "application_number": "NDA203756",
+    "products": [
+      {
+        "brand_name": "COMETRIQ",
+        "active_ingredients": [
+          {
+            "name": "CABOZANTINIB S-MALATE",
+            "strength": "EQ 80MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "COMETRIQ",
+        "active_ingredients": [
+          {
+            "name": "CABOZANTINIB S-MALATE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20121129",
+    "sponsor": "EXELIXIS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "NDA203752-1",
@@ -9400,6 +10469,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA202961-1",
+    "application_number": "ANDA202961",
+    "products": [
+      {
+        "brand_name": "OXCARBAZEPINE",
+        "active_ingredients": [
+          {
+            "name": "OXCARBAZEPINE",
+            "strength": "300MG/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20120917",
+    "sponsor": "AMNEAL PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "ANDA090862-1",
@@ -10368,6 +11459,55 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA090278-1",
+    "application_number": "ANDA090278",
+    "products": [
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "25MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20090327",
+    "sponsor": "SUN PHARM",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "ANDA079242-1",
     "application_number": "ANDA079242",
     "products": [
@@ -10421,6 +11561,55 @@
     "discovered_at": "2026-11-21T03:45:55.434379+00:00"
   },
   {
+    "id": "ANDA078645-1",
+    "application_number": "ANDA078645",
+    "products": [
+      {
+        "brand_name": "LAMOTRIGINE",
+        "active_ingredients": [
+          {
+            "name": "LAMOTRIGINE",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LAMOTRIGINE",
+        "active_ingredients": [
+          {
+            "name": "LAMOTRIGINE",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LAMOTRIGINE",
+        "active_ingredients": [
+          {
+            "name": "LAMOTRIGINE",
+            "strength": "150MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LAMOTRIGINE",
+        "active_ingredients": [
+          {
+            "name": "LAMOTRIGINE",
+            "strength": "25MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20090127",
+    "sponsor": "AIPING PHARM INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
     "id": "NDA022196-1",
     "application_number": "NDA022196",
     "products": [
@@ -10441,6 +11630,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA078069-1",
+    "application_number": "ANDA078069",
+    "products": [
+      {
+        "brand_name": "OXCARBAZEPINE",
+        "active_ingredients": [
+          {
+            "name": "OXCARBAZEPINE",
+            "strength": "600MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OXCARBAZEPINE",
+        "active_ingredients": [
+          {
+            "name": "OXCARBAZEPINE",
+            "strength": "150MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OXCARBAZEPINE",
+        "active_ingredients": [
+          {
+            "name": "OXCARBAZEPINE",
+            "strength": "300MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20080111",
+    "sponsor": "BRECKENRIDGE PHARM",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "BLA125166-1",
@@ -10582,6 +11811,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "NDA021630-1",
+    "application_number": "NDA021630",
+    "products": [
+      {
+        "brand_name": "VFEND",
+        "active_ingredients": [
+          {
+            "name": "VORICONAZOLE",
+            "strength": "200MG/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20031219",
+    "sponsor": "PF PRISM CV",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
     "id": "NDA021567-1",
@@ -11649,5 +12900,27 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "ANDA084306-1",
+    "application_number": "ANDA084306",
+    "products": [
+      {
+        "brand_name": "MYDRIACYL",
+        "active_ingredients": [
+          {
+            "name": "TROPICAMIDE",
+            "strength": "1%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19741206",
+    "sponsor": "ALCON LABS INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   }
 ]
