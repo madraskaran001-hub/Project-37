@@ -1069,6 +1069,28 @@
     "discovered_at": "2026-12-03T05:03:17.360813+00:00"
   },
   {
+    "id": "ANDA218621-1",
+    "application_number": "ANDA218621",
+    "products": [
+      {
+        "brand_name": "EPHEDRINE SULFATE",
+        "active_ingredients": [
+          {
+            "name": "EPHEDRINE SULFATE",
+            "strength": "50MG/ML (50MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261124",
+    "sponsor": "SABA ILAC SANAYI",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
+  },
+  {
     "id": "ANDA217395-1",
     "application_number": "ANDA217395",
     "products": [
@@ -4698,6 +4720,37 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA215276-1",
+    "application_number": "ANDA215276",
+    "products": [
+      {
+        "brand_name": "HABITROL",
+        "active_ingredients": [
+          {
+            "name": "NICOTINE POLACRILEX",
+            "strength": "EQ 4MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "HABITROL",
+        "active_ingredients": [
+          {
+            "name": "NICOTINE POLACRILEX",
+            "strength": "EQ 2MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250717",
+    "sponsor": "DR REDDYS LABS SA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
+  },
+  {
     "id": "ANDA209543-1",
     "application_number": "ANDA209543",
     "products": [
@@ -5303,6 +5356,58 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-15T03:46:38.900339+00:00"
+  },
+  {
+    "id": "NDA216158-1",
+    "application_number": "NDA216158",
+    "products": [
+      {
+        "brand_name": "COBENFY",
+        "active_ingredients": [
+          {
+            "name": "TROSPIUM CHLORIDE",
+            "strength": "30MG"
+          },
+          {
+            "name": "XANOMELINE TARTRATE",
+            "strength": "EQ 125MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "COBENFY",
+        "active_ingredients": [
+          {
+            "name": "TROSPIUM CHLORIDE",
+            "strength": "20MG"
+          },
+          {
+            "name": "XANOMELINE TARTRATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "COBENFY",
+        "active_ingredients": [
+          {
+            "name": "TROSPIUM CHLORIDE",
+            "strength": "20MG"
+          },
+          {
+            "name": "XANOMELINE TARTRATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240926",
+    "sponsor": "BRISTOL-MYERS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
   },
   {
     "id": "BLA761298-1",
@@ -8499,6 +8604,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA209860-1",
+    "application_number": "ANDA209860",
+    "products": [
+      {
+        "brand_name": "TRANEXAMIC ACID",
+        "active_ingredients": [
+          {
+            "name": "TRANEXAMIC ACID",
+            "strength": "100MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200114",
+    "sponsor": "APOTEX",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
+  },
+  {
     "id": "NDA212608-1",
     "application_number": "NDA212608",
     "products": [
@@ -9670,6 +9797,46 @@
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
   },
   {
+    "id": "NDA209501-1",
+    "application_number": "NDA209501",
+    "products": [
+      {
+        "brand_name": "LYRICA CR",
+        "active_ingredients": [
+          {
+            "name": "PREGABALIN",
+            "strength": "330MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LYRICA CR",
+        "active_ingredients": [
+          {
+            "name": "PREGABALIN",
+            "strength": "82.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LYRICA CR",
+        "active_ingredients": [
+          {
+            "name": "PREGABALIN",
+            "strength": "165MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20171011",
+    "sponsor": "UPJOHN",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
+  },
+  {
     "id": "ANDA091646-1",
     "application_number": "ANDA091646",
     "products": [
@@ -10031,6 +10198,45 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA206941-1",
+    "application_number": "ANDA206941",
+    "products": [
+      {
+        "brand_name": "GUAIFENESIN AND DEXTROMETHORPHAN HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "DEXTROMETHORPHAN HYDROBROMIDE",
+            "strength": "60MG"
+          },
+          {
+            "name": "GUAIFENESIN",
+            "strength": "1.2GM"
+          }
+        ]
+      },
+      {
+        "brand_name": "GUAIFENESIN AND DEXTROMETHORPHAN HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "DEXTROMETHORPHAN HYDROBROMIDE",
+            "strength": "30MG"
+          },
+          {
+            "name": "GUAIFENESIN",
+            "strength": "600MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20170317",
+    "sponsor": "AUROBINDO PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
   },
   {
     "id": "ANDA203841-1",
@@ -10792,6 +10998,55 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
+  },
+  {
+    "id": "ANDA202392-1",
+    "application_number": "ANDA202392",
+    "products": [
+      {
+        "brand_name": "RAMIPRIL",
+        "active_ingredients": [
+          {
+            "name": "RAMIPRIL",
+            "strength": "5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RAMIPRIL",
+        "active_ingredients": [
+          {
+            "name": "RAMIPRIL",
+            "strength": "1.25MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RAMIPRIL",
+        "active_ingredients": [
+          {
+            "name": "RAMIPRIL",
+            "strength": "10MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RAMIPRIL",
+        "active_ingredients": [
+          {
+            "name": "RAMIPRIL",
+            "strength": "2.5MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20140415",
+    "sponsor": "ACCORD HLTHCARE",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
   },
   {
     "id": "ANDA201024-1",
@@ -11662,6 +11917,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "ANDA090625-1",
+    "application_number": "ANDA090625",
+    "products": [
+      {
+        "brand_name": "CLOPIDOGREL BISULFATE",
+        "active_ingredients": [
+          {
+            "name": "CLOPIDOGREL BISULFATE",
+            "strength": "EQ 300MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20120517",
+    "sponsor": "ANI PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
   },
   {
     "id": "ANDA091441-1",
@@ -13524,6 +13801,45 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA020971-1",
+    "application_number": "NDA020971",
+    "products": [
+      {
+        "brand_name": "SEPTOCAINE",
+        "active_ingredients": [
+          {
+            "name": "ARTICAINE HYDROCHLORIDE",
+            "strength": "4%"
+          },
+          {
+            "name": "EPINEPHRINE BITARTRATE",
+            "strength": "EQ 0.0085MG BASE/1.7ML (4%"
+          }
+        ]
+      },
+      {
+        "brand_name": "SEPTOCAINE",
+        "active_ingredients": [
+          {
+            "name": "ARTICAINE HYDROCHLORIDE",
+            "strength": "4%"
+          },
+          {
+            "name": "EPINEPHRINE BITARTRATE",
+            "strength": "EQ 0.017MG BASE/1.7ML (4%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20000403",
+    "sponsor": "DEPROCO",
+    "classification": "Type 1 - New Molecular Entity and Type 4 - New Combination",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-04T04:12:02.663839+00:00"
   },
   {
     "id": "NDA021129-1",
