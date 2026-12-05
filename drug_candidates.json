@@ -31,6 +31,46 @@
     "discovered_at": "2026-12-03T05:03:17.360813+00:00"
   },
   {
+    "id": "NDA208297-1",
+    "application_number": "NDA208297",
+    "products": [
+      {
+        "brand_name": "PEMETREXED FOR INJECTION",
+        "active_ingredients": [
+          {
+            "name": "PEMETREXED",
+            "strength": "1G"
+          }
+        ]
+      },
+      {
+        "brand_name": "PEMETREXED FOR INJECTION",
+        "active_ingredients": [
+          {
+            "name": "PEMETREXED",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "PEMETREXED FOR INJECTION",
+        "active_ingredients": [
+          {
+            "name": "PEMETREXED",
+            "strength": "500MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261130",
+    "sponsor": "DR REDDYS LABS INC",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-05T03:55:34.024006+00:00"
+  },
+  {
     "id": "ANDA217545-1",
     "application_number": "ANDA217545",
     "products": [
@@ -4004,6 +4044,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA211478-1",
+    "application_number": "ANDA211478",
+    "products": [
+      {
+        "brand_name": "DAPAGLIFLOZIN",
+        "active_ingredients": [
+          {
+            "name": "DAPAGLIFLOZIN",
+            "strength": "5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "DAPAGLIFLOZIN",
+        "active_ingredients": [
+          {
+            "name": "DAPAGLIFLOZIN",
+            "strength": "10MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260406",
+    "sponsor": "MSN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-05T03:55:34.024006+00:00"
   },
   {
     "id": "BLA761326-2",
@@ -10283,6 +10354,37 @@
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
+    "id": "ANDA206872-1",
+    "application_number": "ANDA206872",
+    "products": [
+      {
+        "brand_name": "ENTECAVIR",
+        "active_ingredients": [
+          {
+            "name": "ENTECAVIR",
+            "strength": "0.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ENTECAVIR",
+        "active_ingredients": [
+          {
+            "name": "ENTECAVIR",
+            "strength": "1MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20161206",
+    "sponsor": "CIPLA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-05T03:55:34.024006+00:00"
+  },
+  {
     "id": "NDA208464-1",
     "application_number": "NDA208464",
     "products": [
@@ -10868,6 +10970,37 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "BLA125553-1",
+    "application_number": "BLA125553",
+    "products": [
+      {
+        "brand_name": "ZARXIO",
+        "active_ingredients": [
+          {
+            "name": "FILGRASTIM-SNDZ",
+            "strength": "480 mcg/0.8 mL"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZARXIO",
+        "active_ingredients": [
+          {
+            "name": "FILGRASTIM-SNDZ",
+            "strength": "300 mcg/0.5 mL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20150306",
+    "sponsor": "SANDOZ INC",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-05T03:55:34.024006+00:00"
+  },
+  {
     "id": "NDA206947-1",
     "application_number": "NDA206947",
     "products": [
@@ -11108,6 +11241,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA203761-1",
+    "application_number": "ANDA203761",
+    "products": [
+      {
+        "brand_name": "ONDANSETRON HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "ONDANSETRON HYDROCHLORIDE",
+            "strength": "EQ 4MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ONDANSETRON HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "ONDANSETRON HYDROCHLORIDE",
+            "strength": "EQ 8MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20140123",
+    "sponsor": "IPCA LABS LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-05T03:55:34.024006+00:00"
   },
   {
     "id": "ANDA090774-1",
@@ -13962,6 +14126,55 @@
     "discovered_at": "2026-11-27T03:54:53.363710+00:00"
   },
   {
+    "id": "NDA020785-1",
+    "application_number": "NDA020785",
+    "products": [
+      {
+        "brand_name": "THALOMID",
+        "active_ingredients": [
+          {
+            "name": "THALIDOMIDE",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "THALOMID",
+        "active_ingredients": [
+          {
+            "name": "THALIDOMIDE",
+            "strength": "150MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "THALOMID",
+        "active_ingredients": [
+          {
+            "name": "THALIDOMIDE",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "THALOMID",
+        "active_ingredients": [
+          {
+            "name": "THALIDOMIDE",
+            "strength": "200MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19980716",
+    "sponsor": "BRISTOL-MYERS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-05T03:55:34.024006+00:00"
+  },
+  {
     "id": "NDA020834-1",
     "application_number": "NDA020834",
     "products": [
@@ -14048,6 +14261,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "ANDA040165-1",
+    "application_number": "ANDA040165",
+    "products": [
+      {
+        "brand_name": "AKPENTOLATE",
+        "active_ingredients": [
+          {
+            "name": "CYCLOPENTOLATE HYDROCHLORIDE",
+            "strength": "2%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19970113",
+    "sponsor": "RISING",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-05T03:55:34.024006+00:00"
   },
   {
     "id": "ANDA074625-1",
