@@ -4822,6 +4822,28 @@
     "discovered_at": "2026-12-04T04:12:02.663839+00:00"
   },
   {
+    "id": "NDA219301-1",
+    "application_number": "NDA219301",
+    "products": [
+      {
+        "brand_name": "EKTERLY",
+        "active_ingredients": [
+          {
+            "name": "SEBETRALSTAT",
+            "strength": "300MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250703",
+    "sponsor": "KALVISTA",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-08T14:00:33.075620+00:00"
+  },
+  {
     "id": "ANDA209543-1",
     "application_number": "ANDA209543",
     "products": [
@@ -5616,6 +5638,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-16T04:00:39.904280+00:00"
+  },
+  {
+    "id": "ANDA209266-1",
+    "application_number": "ANDA209266",
+    "products": [
+      {
+        "brand_name": "AVANAFIL",
+        "active_ingredients": [
+          {
+            "name": "AVANAFIL",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "AVANAFIL",
+        "active_ingredients": [
+          {
+            "name": "AVANAFIL",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "AVANAFIL",
+        "active_ingredients": [
+          {
+            "name": "AVANAFIL",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240614",
+    "sponsor": "HETERO LABS LTD V",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-08T14:00:33.075620+00:00"
   },
   {
     "id": "ANDA217193-1",
@@ -8755,6 +8817,73 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "NDA213051-1",
+    "application_number": "NDA213051",
+    "products": [
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "9MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "1.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RYBELSUS",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "7MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "4MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RYBELSUS",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "14MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RYBELSUS",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "3MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190920",
+    "sponsor": "NOVO",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-08T14:00:33.075620+00:00"
+  },
+  {
     "id": "NDA211675-1",
     "application_number": "NDA211675",
     "products": [
@@ -9344,6 +9473,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA207868-1",
+    "application_number": "ANDA207868",
+    "products": [
+      {
+        "brand_name": "NICOTINE POLACRILEX",
+        "active_ingredients": [
+          {
+            "name": "NICOTINE POLACRILEX",
+            "strength": "EQ 2MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "NICOTINE POLACRILEX",
+        "active_ingredients": [
+          {
+            "name": "NICOTINE POLACRILEX",
+            "strength": "EQ 4MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190207",
+    "sponsor": "PLD ACQUISITIONS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-08T14:00:33.075620+00:00"
   },
   {
     "id": "ANDA204843-1",
