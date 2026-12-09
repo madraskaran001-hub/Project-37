@@ -1,5 +1,80 @@
 [
   {
+    "id": "BLA761377-2",
+    "application_number": "BLA761377",
+    "products": [
+      {
+        "brand_name": "EYDENZELT",
+        "active_ingredients": [
+          {
+            "name": "AFLIBERCEPT-BOAV",
+            "strength": "2MG(0.05ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261203",
+    "sponsor": "CELLTRION INC",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
+    "id": "BLA761435-1",
+    "application_number": "BLA761435",
+    "products": [
+      {
+        "brand_name": "JYELEI",
+        "active_ingredients": [
+          {
+            "name": "AFLIBERCEPT-CYYN",
+            "strength": "2MG(0.05ML/ of 40MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261203",
+    "sponsor": "ALVOTECH USA INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
+    "id": "ANDA219549-1",
+    "application_number": "ANDA219549",
+    "products": [
+      {
+        "brand_name": "PHENYLEPHRINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "PHENYLEPHRINE HYDROCHLORIDE",
+            "strength": "2.5%"
+          }
+        ]
+      },
+      {
+        "brand_name": "PHENYLEPHRINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "PHENYLEPHRINE HYDROCHLORIDE",
+            "strength": "10%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261202",
+    "sponsor": "SENTISS PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
     "id": "ANDA219929-1",
     "application_number": "ANDA219929",
     "products": [
@@ -69,6 +144,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-05T03:55:34.024006+00:00"
+  },
+  {
+    "id": "ANDA217680-1",
+    "application_number": "ANDA217680",
+    "products": [
+      {
+        "brand_name": "SELENIOUS ACID",
+        "active_ingredients": [
+          {
+            "name": "SELENIOUS ACID",
+            "strength": "EQ 60MCG SELENIUM/ML (EQ 60MCG SELENIUM/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "SELENIOUS ACID",
+        "active_ingredients": [
+          {
+            "name": "SELENIOUS ACID",
+            "strength": "EQ 600MCG SELENIUM/10ML (EQ 60MCG SELENIUM/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "SELENIOUS ACID",
+        "active_ingredients": [
+          {
+            "name": "SELENIOUS ACID",
+            "strength": "EQ 12MCG SELENIUM/2ML (EQ 6MCG SELENIUM/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261127",
+    "sponsor": "HIKMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
   },
   {
     "id": "ANDA217545-1",
@@ -4676,6 +4791,28 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "BLA761377-1",
+    "application_number": "BLA761377",
+    "products": [
+      {
+        "brand_name": "EYDENZELT",
+        "active_ingredients": [
+          {
+            "name": "AFLIBERCEPT-BOAV",
+            "strength": "2MG(0.05ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20251002",
+    "sponsor": "CELLTRION INC",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
     "id": "ANDA219922-1",
     "application_number": "ANDA219922",
     "products": [
@@ -8817,6 +8954,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "BLA761045-1",
+    "application_number": "BLA761045",
+    "products": [
+      {
+        "brand_name": "ZIEXTENZO",
+        "active_ingredients": [
+          {
+            "name": "PEGFILGRASTIM-BMEZ",
+            "strength": "6MG/0.6ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20191104",
+    "sponsor": "SANDOZ INC",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
     "id": "NDA213051-1",
     "application_number": "NDA213051",
     "products": [
@@ -11240,6 +11399,28 @@
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
   },
   {
+    "id": "ANDA203005-1",
+    "application_number": "ANDA203005",
+    "products": [
+      {
+        "brand_name": "MYCOPHENOLATE MOFETIL",
+        "active_ingredients": [
+          {
+            "name": "MYCOPHENOLATE MOFETIL",
+            "strength": "200MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20141114",
+    "sponsor": "ALKEM LABS LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
     "id": "ANDA204314-1",
     "application_number": "ANDA204314",
     "products": [
@@ -12637,6 +12818,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA090554-1",
+    "application_number": "ANDA090554",
+    "products": [
+      {
+        "brand_name": "DIVALPROEX SODIUM",
+        "active_ingredients": [
+          {
+            "name": "DIVALPROEX SODIUM",
+            "strength": "EQ 250MG VALPROIC ACID"
+          }
+        ]
+      },
+      {
+        "brand_name": "DIVALPROEX SODIUM",
+        "active_ingredients": [
+          {
+            "name": "DIVALPROEX SODIUM",
+            "strength": "EQ 500MG VALPROIC ACID"
+          }
+        ]
+      },
+      {
+        "brand_name": "DIVALPROEX SODIUM",
+        "active_ingredients": [
+          {
+            "name": "DIVALPROEX SODIUM",
+            "strength": "EQ 125MG VALPROIC ACID"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20110421",
+    "sponsor": "AUROBINDO PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
   },
   {
     "id": "ANDA079163-1",
@@ -14795,6 +15016,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "NDA019893-1",
+    "application_number": "NDA019893",
+    "products": [
+      {
+        "brand_name": "DEXTROSE 70% IN PLASTIC CONTAINER",
+        "active_ingredients": [
+          {
+            "name": "DEXTROSE",
+            "strength": "70GM/100ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19891226",
+    "sponsor": "OTSUKA ICU MEDCL",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
     "id": "NDA050627-1",
     "application_number": "NDA050627",
     "products": [
@@ -15005,6 +15248,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA018080-1",
+    "application_number": "NDA018080",
+    "products": [
+      {
+        "brand_name": "DEXTROSE 10% IN PLASTIC CONTAINER",
+        "active_ingredients": [
+          {
+            "name": "DEXTROSE",
+            "strength": "10GM/100ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19790828",
+    "sponsor": "OTSUKA ICU MEDCL",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-09T16:04:57.719055+00:00"
   },
   {
     "id": "ANDA084843-1",
