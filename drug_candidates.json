@@ -7694,6 +7694,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA213312-1",
+    "application_number": "NDA213312",
+    "products": [
+      {
+        "brand_name": "FYARRO",
+        "active_ingredients": [
+          {
+            "name": "SIROLIMUS",
+            "strength": "100MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20211122",
+    "sponsor": "AADI",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-10T17:51:24.793665+00:00"
+  },
+  {
     "id": "ANDA214272-1",
     "application_number": "ANDA214272",
     "products": [
@@ -13346,6 +13368,28 @@
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
   },
   {
+    "id": "NDA022488-1",
+    "application_number": "NDA022488",
+    "products": [
+      {
+        "brand_name": "LYRICA",
+        "active_ingredients": [
+          {
+            "name": "PREGABALIN",
+            "strength": "20MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20100104",
+    "sponsor": "UPJOHN",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-10T17:51:24.793665+00:00"
+  },
+  {
     "id": "ANDA077471-1",
     "application_number": "ANDA077471",
     "products": [
@@ -13739,6 +13783,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "NDA022068-1",
+    "application_number": "NDA022068",
+    "products": [
+      {
+        "brand_name": "TASIGNA",
+        "active_ingredients": [
+          {
+            "name": "NILOTINIB HYDROCHLORIDE",
+            "strength": "EQ 150MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "TASIGNA",
+        "active_ingredients": [
+          {
+            "name": "NILOTINIB HYDROCHLORIDE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "TASIGNA",
+        "active_ingredients": [
+          {
+            "name": "NILOTINIB HYDROCHLORIDE",
+            "strength": "EQ 200MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20071029",
+    "sponsor": "NOVARTIS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-10T17:51:24.793665+00:00"
   },
   {
     "id": "BLA125166-1",
