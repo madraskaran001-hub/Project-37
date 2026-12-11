@@ -1,5 +1,107 @@
 [
   {
+    "id": "ANDA218299-1",
+    "application_number": "ANDA218299",
+    "products": [
+      {
+        "brand_name": "SELENIUM SULFIDE",
+        "active_ingredients": [
+          {
+            "name": "SELENIUM SULFIDE",
+            "strength": "2.5%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261207",
+    "sponsor": "RISING",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
+    "id": "ANDA219830-2",
+    "application_number": "ANDA219830",
+    "products": [
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 11MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261207",
+    "sponsor": "ORIENT PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
+    "id": "ANDA219225-1",
+    "application_number": "ANDA219225",
+    "products": [
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "2.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "1.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "0.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "2MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "1MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261204",
+    "sponsor": "SANDOZ",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
     "id": "BLA761377-2",
     "application_number": "BLA761377",
     "products": [
@@ -42,6 +144,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
+    "id": "NDA219758-1",
+    "application_number": "NDA219758",
+    "products": [
+      {
+        "brand_name": "VELEXBRU",
+        "active_ingredients": [
+          {
+            "name": "TIRABRUTINIB",
+            "strength": "80MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261203",
+    "sponsor": "DECIPHERA PHARMS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
     "id": "ANDA219549-1",
@@ -4065,6 +4189,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA219830-1",
+    "application_number": "ANDA219830",
+    "products": [
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 11MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260609",
+    "sponsor": "ORIENT PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
     "id": "ANDA220458-1",
     "application_number": "ANDA220458",
     "products": [
@@ -4190,6 +4336,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-05T03:55:34.024006+00:00"
+  },
+  {
+    "id": "ANDA219819-1",
+    "application_number": "ANDA219819",
+    "products": [
+      {
+        "brand_name": "NINTEDANIB ESYLATE",
+        "active_ingredients": [
+          {
+            "name": "NINTEDANIB ESYLATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "NINTEDANIB ESYLATE",
+        "active_ingredients": [
+          {
+            "name": "NINTEDANIB ESYLATE",
+            "strength": "EQ 150MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260402",
+    "sponsor": "DEXCEL",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
     "id": "BLA761326-2",
@@ -8229,6 +8406,28 @@
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
   },
   {
+    "id": "NDA214096-1",
+    "application_number": "NDA214096",
+    "products": [
+      {
+        "brand_name": "TEPMETKO",
+        "active_ingredients": [
+          {
+            "name": "TEPOTINIB HYDROCHLORIDE",
+            "strength": "EQ 225MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210203",
+    "sponsor": "EMD SERONO INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
     "id": "NDA212887-1",
     "application_number": "NDA212887",
     "products": [
@@ -9136,6 +9335,28 @@
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
+    "id": "ANDA212676-1",
+    "application_number": "ANDA212676",
+    "products": [
+      {
+        "brand_name": "TRANEXAMIC ACID",
+        "active_ingredients": [
+          {
+            "name": "TRANEXAMIC ACID",
+            "strength": "100MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190717",
+    "sponsor": "MILLA PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
     "id": "NDA210557-1",
     "application_number": "NDA210557",
     "products": [
@@ -9685,6 +9906,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-08T14:00:33.075620+00:00"
+  },
+  {
+    "id": "ANDA211858-1",
+    "application_number": "ANDA211858",
+    "products": [
+      {
+        "brand_name": "MESALAMINE",
+        "active_ingredients": [
+          {
+            "name": "MESALAMINE",
+            "strength": "1.2GM"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190125",
+    "sponsor": "SUN PHARM",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
     "id": "ANDA204843-1",
@@ -11121,6 +11364,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
+  },
+  {
+    "id": "ANDA202754-1",
+    "application_number": "ANDA202754",
+    "products": [
+      {
+        "brand_name": "ESCITALOPRAM OXALATE",
+        "active_ingredients": [
+          {
+            "name": "ESCITALOPRAM OXALATE",
+            "strength": "EQ 5MG BASE/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160331",
+    "sponsor": "MACLEODS PHARMS LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
     "id": "ANDA205035-1",
@@ -13299,6 +13564,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA022562-1",
+    "application_number": "NDA022562",
+    "products": [
+      {
+        "brand_name": "CARBAGLU",
+        "active_ingredients": [
+          {
+            "name": "CARGLUMIC ACID",
+            "strength": "200MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20100318",
+    "sponsor": "RECORDATI RARE",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
     "id": "ANDA078879-1",
