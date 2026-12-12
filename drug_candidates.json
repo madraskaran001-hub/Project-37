@@ -44,6 +44,58 @@
     "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
+    "id": "ANDA218432-1",
+    "application_number": "ANDA218432",
+    "products": [
+      {
+        "brand_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+        "active_ingredients": [
+          {
+            "name": "HYDROCHLOROTHIAZIDE",
+            "strength": "12.5MG"
+          },
+          {
+            "name": "LOSARTAN POTASSIUM",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+        "active_ingredients": [
+          {
+            "name": "HYDROCHLOROTHIAZIDE",
+            "strength": "25MG"
+          },
+          {
+            "name": "LOSARTAN POTASSIUM",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+        "active_ingredients": [
+          {
+            "name": "HYDROCHLOROTHIAZIDE",
+            "strength": "12.5MG"
+          },
+          {
+            "name": "LOSARTAN POTASSIUM",
+            "strength": "50MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261207",
+    "sponsor": "MSN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "ANDA219225-1",
     "application_number": "ANDA219225",
     "products": [
@@ -100,6 +152,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
+    "id": "NDA221259-1",
+    "application_number": "NDA221259",
+    "products": [
+      {
+        "brand_name": "ARAYHU",
+        "active_ingredients": [
+          {
+            "name": "ATOMOXETINE",
+            "strength": "4MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261204",
+    "sponsor": "ROSEMONT PHARMS",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "BLA761377-2",
@@ -166,6 +240,50 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-11T19:08:29.336692+00:00"
+  },
+  {
+    "id": "ANDA220813-1",
+    "application_number": "ANDA220813",
+    "products": [
+      {
+        "brand_name": "ARFORMOTEROL TARTRATE",
+        "active_ingredients": [
+          {
+            "name": "ARFORMOTEROL TARTRATE",
+            "strength": "EQ 0.015MG BASE/2ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261203",
+    "sponsor": "FOSUN PHARMA XUZHOU",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
+    "id": "ANDA220882-1",
+    "application_number": "ANDA220882",
+    "products": [
+      {
+        "brand_name": "PRAZIQUANTEL",
+        "active_ingredients": [
+          {
+            "name": "PRAZIQUANTEL",
+            "strength": "600MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261203",
+    "sponsor": "NOVITIUM PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "ANDA219549-1",
@@ -5619,6 +5737,28 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "BLA761394-1",
+    "application_number": "BLA761394",
+    "products": [
+      {
+        "brand_name": "DATROWAY",
+        "active_ingredients": [
+          {
+            "name": "DATOPOTAMAB DERUXTECAN-DLNK",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250117",
+    "sponsor": "DAIICHI SANKYO INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "ANDA218492-1",
     "application_number": "ANDA218492",
     "products": [
@@ -6471,6 +6611,55 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "ANDA217231-1",
+    "application_number": "ANDA217231",
+    "products": [
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOPIRAMATE",
+        "active_ingredients": [
+          {
+            "name": "TOPIRAMATE",
+            "strength": "25MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20231117",
+    "sponsor": "DR REDDYS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "BLA761349-1",
@@ -8835,6 +9024,37 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "ANDA213864-1",
+    "application_number": "ANDA213864",
+    "products": [
+      {
+        "brand_name": "FENOFIBRATE",
+        "active_ingredients": [
+          {
+            "name": "FENOFIBRATE",
+            "strength": "54MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "FENOFIBRATE",
+        "active_ingredients": [
+          {
+            "name": "FENOFIBRATE",
+            "strength": "160MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200612",
+    "sponsor": "MANKIND PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "ANDA203442-1",
     "application_number": "ANDA203442",
     "products": [
@@ -10673,6 +10893,28 @@
     "discovered_at": "2026-11-21T03:45:55.434379+00:00"
   },
   {
+    "id": "ANDA206713-1",
+    "application_number": "ANDA206713",
+    "products": [
+      {
+        "brand_name": "TRANEXAMIC ACID",
+        "active_ingredients": [
+          {
+            "name": "TRANEXAMIC ACID",
+            "strength": "100MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20170627",
+    "sponsor": "MICRO LABS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "ANDA079016-1",
     "application_number": "ANDA079016",
     "products": [
@@ -11232,6 +11474,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA205991-1",
+    "application_number": "ANDA205991",
+    "products": [
+      {
+        "brand_name": "ITRACONAZOLE",
+        "active_ingredients": [
+          {
+            "name": "ITRACONAZOLE",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160526",
+    "sponsor": "ACCORD HLTHCARE",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "ANDA206181-1",
@@ -12062,6 +12326,28 @@
     "discovered_at": "2026-11-18T03:50:12.693255+00:00"
   },
   {
+    "id": "ANDA201580-1",
+    "application_number": "ANDA201580",
+    "products": [
+      {
+        "brand_name": "TRANEXAMIC ACID",
+        "active_ingredients": [
+          {
+            "name": "TRANEXAMIC ACID",
+            "strength": "100MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20130614",
+    "sponsor": "PHARMOBEDIENT",
+    "classification": "Not Applicable",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "ANDA078464-1",
     "application_number": "ANDA078464",
     "products": [
@@ -12658,6 +12944,28 @@
     "discovered_at": "2026-12-03T05:03:17.360813+00:00"
   },
   {
+    "id": "ANDA202221-1",
+    "application_number": "ANDA202221",
+    "products": [
+      {
+        "brand_name": "ESCITALOPRAM OXALATE",
+        "active_ingredients": [
+          {
+            "name": "ESCITALOPRAM OXALATE",
+            "strength": "EQ 5MG BASE/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20120612",
+    "sponsor": "HETERO LABS LTD III",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "ANDA090862-1",
     "application_number": "ANDA090862",
     "products": [
@@ -12896,6 +13204,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-27T03:54:53.363710+00:00"
+  },
+  {
+    "id": "ANDA202227-1",
+    "application_number": "ANDA202227",
+    "products": [
+      {
+        "brand_name": "ESCITALOPRAM OXALATE",
+        "active_ingredients": [
+          {
+            "name": "ESCITALOPRAM OXALATE",
+            "strength": "EQ 5MG BASE/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20120314",
+    "sponsor": "AMNEAL PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "ANDA077561-1",
@@ -14072,6 +14402,28 @@
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
+    "id": "ANDA075919-1",
+    "application_number": "ANDA075919",
+    "products": [
+      {
+        "brand_name": "MOMETASONE FUROATE",
+        "active_ingredients": [
+          {
+            "name": "MOMETASONE FUROATE",
+            "strength": "0.1%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20071129",
+    "sponsor": "FOUGERA PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "NDA022068-1",
     "application_number": "NDA022068",
     "products": [
@@ -14196,6 +14548,28 @@
     "discovered_at": "2026-12-03T05:03:17.360813+00:00"
   },
   {
+    "id": "ANDA076788-1",
+    "application_number": "ANDA076788",
+    "products": [
+      {
+        "brand_name": "MOMETASONE FUROATE",
+        "active_ingredients": [
+          {
+            "name": "MOMETASONE FUROATE",
+            "strength": "0.1%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20060315",
+    "sponsor": "SUN PHARMA CANADA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
     "id": "NDA021812-1",
     "application_number": "NDA021812",
     "products": [
@@ -14225,6 +14599,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "NDA021845-1",
+    "application_number": "NDA021845",
+    "products": [
+      {
+        "brand_name": "REVATIO",
+        "active_ingredients": [
+          {
+            "name": "SILDENAFIL CITRATE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20050603",
+    "sponsor": "VIATRIS",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "NDA021446-1",
@@ -14367,6 +14763,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA075924-1",
+    "application_number": "ANDA075924",
+    "products": [
+      {
+        "brand_name": "DOXEPIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "DOXEPIN HYDROCHLORIDE",
+            "strength": "EQ 10MG BASE/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20040115",
+    "sponsor": "PHARM ASSOC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "NDA021630-1",
@@ -15066,6 +15484,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "NDA020589-1",
+    "application_number": "NDA020589",
+    "products": [
+      {
+        "brand_name": "CHILDREN'S ADVIL-FLAVORED",
+        "active_ingredients": [
+          {
+            "name": "IBUPROFEN",
+            "strength": "100MG/5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "CHILDREN'S ADVIL",
+        "active_ingredients": [
+          {
+            "name": "IBUPROFEN",
+            "strength": "100MG/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19960627",
+    "sponsor": "HALEON US HOLDINGS",
+    "classification": "Type 8 - Partial Rx to OTC Switch",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
     "id": "ANDA074524-1",
