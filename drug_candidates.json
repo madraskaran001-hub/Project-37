@@ -15044,6 +15044,133 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "NDA021265-1",
+    "application_number": "NDA021265",
+    "products": [
+      {
+        "brand_name": "INFUVITE PEDIATRIC (PHARMACY BULK PACKAGE)",
+        "active_ingredients": [
+          {
+            "name": "ASCORBIC ACID",
+            "strength": "80MG/VIAL"
+          },
+          {
+            "name": "BIOTIN",
+            "strength": "0.02MG/VIAL"
+          },
+          {
+            "name": "CHOLECALCIFEROL",
+            "strength": "400 IU/VIAL"
+          },
+          {
+            "name": "CYANOCOBALAMIN",
+            "strength": "0.001MG/VIAL"
+          },
+          {
+            "name": "DEXPANTHENOL",
+            "strength": "5MG/VIAL"
+          },
+          {
+            "name": "FOLIC ACID",
+            "strength": "0.14MG/VIAL"
+          },
+          {
+            "name": "NIACINAMIDE",
+            "strength": "17MG/VIAL"
+          },
+          {
+            "name": "PYRIDOXINE",
+            "strength": "1MG/VIAL"
+          },
+          {
+            "name": "RIBOFLAVIN",
+            "strength": "1.4MG/VIAL"
+          },
+          {
+            "name": "THIAMINE",
+            "strength": "1.2MG/VIAL"
+          },
+          {
+            "name": "TOCOPHEROL ACETATE",
+            "strength": "7 IU/VIAL"
+          },
+          {
+            "name": "VITAMIN A",
+            "strength": "2,300 IU/VIAL"
+          },
+          {
+            "name": "VITAMIN K",
+            "strength": "0.2MG/VIAL"
+          }
+        ]
+      },
+      {
+        "brand_name": "INFUVITE PEDIATRIC",
+        "active_ingredients": [
+          {
+            "name": "ASCORBIC ACID",
+            "strength": "80MG/VIAL"
+          },
+          {
+            "name": "BIOTIN",
+            "strength": "0.02MG/VIAL"
+          },
+          {
+            "name": "CHOLECALCIFEROL",
+            "strength": "400 IU/VIAL"
+          },
+          {
+            "name": "CYANOCOBALAMIN",
+            "strength": "0.001MG/VIAL"
+          },
+          {
+            "name": "DEXPANTHENOL",
+            "strength": "5MG/VIAL"
+          },
+          {
+            "name": "FOLIC ACID",
+            "strength": "0.14MG/VIAL"
+          },
+          {
+            "name": "NIACINAMIDE",
+            "strength": "17MG/VIAL"
+          },
+          {
+            "name": "PYRIDOXINE",
+            "strength": "1MG/VIAL"
+          },
+          {
+            "name": "RIBOFLAVIN",
+            "strength": "1.4MG/VIAL"
+          },
+          {
+            "name": "THIAMINE",
+            "strength": "1.2MG/VIAL"
+          },
+          {
+            "name": "TOCOPHEROL ACETATE",
+            "strength": "7 IU/VIAL"
+          },
+          {
+            "name": "VITAMIN A",
+            "strength": "2,300 IU/VIAL"
+          },
+          {
+            "name": "VITAMIN K",
+            "strength": "0.2MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20010221",
+    "sponsor": "SANDOZ CANADA INC",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-14T18:44:30.742251+00:00"
+  },
+  {
     "id": "NDA021131-1",
     "application_number": "NDA021131",
     "products": [
