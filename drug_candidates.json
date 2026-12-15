@@ -176,6 +176,72 @@
     "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
+    "id": "BLA761461-1",
+    "application_number": "BLA761461",
+    "products": [
+      {
+        "brand_name": "GOMOSDI VICI",
+        "active_ingredients": [
+          {
+            "name": "GOLIMUMAB-AKFT",
+            "strength": "50MG/4ML (12.5MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261204",
+    "sponsor": "ALVOTECH USA INC",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
+    "id": "BLA761462-1",
+    "application_number": "BLA761462",
+    "products": [
+      {
+        "brand_name": "GOMOSDI",
+        "active_ingredients": [
+          {
+            "name": "GOLIMUMAB-AKFT",
+            "strength": "200MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261204",
+    "sponsor": "ALVOTECH USA INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
+    "id": "BLA761471-1",
+    "application_number": "BLA761471",
+    "products": [
+      {
+        "brand_name": "SYBDENSI",
+        "active_ingredients": [
+          {
+            "name": "DENOSUMAB-BCFI",
+            "strength": "60MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261204",
+    "sponsor": "DR REDDYS LABS SA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
     "id": "BLA761377-2",
     "application_number": "BLA761377",
     "products": [
@@ -4276,6 +4342,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "BLA761530-1",
+    "application_number": "BLA761530",
+    "products": [
+      {
+        "brand_name": "LUMVOA",
+        "active_ingredients": [
+          {
+            "name": "VELIGROTUG-VVZE",
+            "strength": "500MG/10ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260626",
+    "sponsor": "VIRIDIAN THERAPEUTICS INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
     "id": "ANDA220972-1",
     "application_number": "ANDA220972",
     "products": [
@@ -4358,6 +4446,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA207694-1",
+    "application_number": "ANDA207694",
+    "products": [
+      {
+        "brand_name": "GLYCEROL PHENYLBUTYRATE",
+        "active_ingredients": [
+          {
+            "name": "GLYCEROL PHENYLBUTYRATE",
+            "strength": "1.1GM/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260430",
+    "sponsor": "LUPIN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "ANDA211466-1",
@@ -5221,6 +5331,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA219155-1",
+    "application_number": "NDA219155",
+    "products": [
+      {
+        "brand_name": "ANZUPGO",
+        "active_ingredients": [
+          {
+            "name": "DELGOCITINIB",
+            "strength": "2%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250723",
+    "sponsor": "LEO PHARMA AS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "ANDA215276-1",
@@ -6611,6 +6743,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "NDA218276-1",
+    "application_number": "NDA218276",
+    "products": [
+      {
+        "brand_name": "FABHALTA",
+        "active_ingredients": [
+          {
+            "name": "IPTACOPAN HYDROCHLORIDE",
+            "strength": "EQ 200MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20231205",
+    "sponsor": "NOVARTIS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "ANDA217231-1",
@@ -10412,6 +10566,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "ANDA209460-1",
+    "application_number": "ANDA209460",
+    "products": [
+      {
+        "brand_name": "ITRACONAZOLE",
+        "active_ingredients": [
+          {
+            "name": "ITRACONAZOLE",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20180824",
+    "sponsor": "TORRENT",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
     "id": "ANDA204393-1",
     "application_number": "ANDA204393",
     "products": [
@@ -11033,6 +11209,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "NDA208083-1",
+    "application_number": "NDA208083",
+    "products": [
+      {
+        "brand_name": "CLINDAMYCIN PHOSPHATE IN 0.9% SODIUM CHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "CLINDAMYCIN PHOSPHATE",
+            "strength": "EQ 900MG BASE/50ML (EQ 18MG BASE/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "CLINDAMYCIN PHOSPHATE IN 0.9% SODIUM CHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "CLINDAMYCIN PHOSPHATE",
+            "strength": "EQ 300MG BASE/50ML (EQ 6MG BASE/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "CLINDAMYCIN PHOSPHATE IN 0.9% SODIUM CHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "CLINDAMYCIN PHOSPHATE",
+            "strength": "EQ 600MG BASE/50ML (EQ 12MG BASE/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20170420",
+    "sponsor": "BAXTER HLTHCARE CORP",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "NDA209241-1",
@@ -12206,6 +12422,46 @@
     "discovered_at": "2026-12-03T05:03:17.360813+00:00"
   },
   {
+    "id": "ANDA090723-1",
+    "application_number": "ANDA090723",
+    "products": [
+      {
+        "brand_name": "DULOXETINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "DULOXETINE HYDROCHLORIDE",
+            "strength": "EQ 30MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "DULOXETINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "DULOXETINE HYDROCHLORIDE",
+            "strength": "EQ 60MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "DULOXETINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "DULOXETINE HYDROCHLORIDE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20131211",
+    "sponsor": "MARKSANS PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
     "id": "BLA125486-1",
     "application_number": "BLA125486",
     "products": [
@@ -12404,6 +12660,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA203510-1",
+    "application_number": "NDA203510",
+    "products": [
+      {
+        "brand_name": "PHENYLEPHRINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "PHENYLEPHRINE HYDROCHLORIDE",
+            "strength": "2.5%"
+          }
+        ]
+      },
+      {
+        "brand_name": "PHENYLEPHRINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "PHENYLEPHRINE HYDROCHLORIDE",
+            "strength": "10%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20130321",
+    "sponsor": "PARAGON BIOTECK",
+    "classification": "Type 7 - Drug Already Marketed without Approved NDA",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "NDA202091-1",
@@ -13206,6 +13493,28 @@
     "discovered_at": "2026-11-27T03:54:53.363710+00:00"
   },
   {
+    "id": "ANDA079062-1",
+    "application_number": "ANDA079062",
+    "products": [
+      {
+        "brand_name": "ESCITALOPRAM OXALATE",
+        "active_ingredients": [
+          {
+            "name": "ESCITALOPRAM OXALATE",
+            "strength": "EQ 5MG BASE/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20120402",
+    "sponsor": "AUROBINDO PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
     "id": "ANDA202227-1",
     "application_number": "ANDA202227",
     "products": [
@@ -13324,6 +13633,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "ANDA091327-1",
+    "application_number": "ANDA091327",
+    "products": [
+      {
+        "brand_name": "CHILDREN'S CETIRIZINE HYDROCHLORIDE HIVES RELIEF",
+        "active_ingredients": [
+          {
+            "name": "CETIRIZINE HYDROCHLORIDE",
+            "strength": "5MG/5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "CHILDREN'S CETIRIZINE HYDROCHLORIDE ALLERGY",
+        "active_ingredients": [
+          {
+            "name": "CETIRIZINE HYDROCHLORIDE",
+            "strength": "5MG/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20111017",
+    "sponsor": "BAJAJ",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "ANDA200651-1",
@@ -14045,6 +14385,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "NDA022473-1",
+    "application_number": "NDA022473",
+    "products": [
+      {
+        "brand_name": "REVATIO",
+        "active_ingredients": [
+          {
+            "name": "SILDENAFIL CITRATE",
+            "strength": "EQ 10MG BASE/12.5ML (EQ 0.8MG BASE/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20091118",
+    "sponsor": "VIATRIS",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "ANDA090191-1",
@@ -15799,6 +16161,37 @@
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
   },
   {
+    "id": "NDA019658-1",
+    "application_number": "NDA019658",
+    "products": [
+      {
+        "brand_name": "CLARITIN",
+        "active_ingredients": [
+          {
+            "name": "LORATADINE",
+            "strength": "10MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CLARITIN HIVES RELIEF",
+        "active_ingredients": [
+          {
+            "name": "LORATADINE",
+            "strength": "10MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19930412",
+    "sponsor": "BAYER HEALTHCARE LLC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
     "id": "NDA020118-1",
     "application_number": "NDA020118",
     "products": [
@@ -16217,6 +16610,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
+    "id": "NDA017464-1",
+    "application_number": "NDA017464",
+    "products": [
+      {
+        "brand_name": "SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+        "active_ingredients": [
+          {
+            "name": "SODIUM CHLORIDE",
+            "strength": "900MG/100ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19780208",
+    "sponsor": "B BRAUN",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
     "id": "ANDA084843-1",
