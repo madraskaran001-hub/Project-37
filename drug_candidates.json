@@ -1,5 +1,27 @@
 [
   {
+    "id": "ANDA218803-1",
+    "application_number": "ANDA218803",
+    "products": [
+      {
+        "brand_name": "VALGANCICLOVIR HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "VALGANCICLOVIR HYDROCHLORIDE",
+            "strength": "50MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261208",
+    "sponsor": "EPIC PHARMA LLC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-16T14:01:30.154211+00:00"
+  },
+  {
     "id": "ANDA218299-1",
     "application_number": "ANDA218299",
     "products": [
@@ -5019,6 +5041,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "BLA761212-1",
+    "application_number": "BLA761212",
+    "products": [
+      {
+        "brand_name": "ARMLUPEG",
+        "active_ingredients": [
+          {
+            "name": "PEGFILGRASTIM-UNNE",
+            "strength": "6MG/0.6ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20251128",
+    "sponsor": "LUPIN LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-16T14:01:30.154211+00:00"
+  },
+  {
     "id": "ANDA219442-1",
     "application_number": "ANDA219442",
     "products": [
@@ -7621,6 +7665,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "BLA761291-1",
+    "application_number": "BLA761291",
+    "products": [
+      {
+        "brand_name": "TECVAYLI",
+        "active_ingredients": [
+          {
+            "name": "TECLISTAMAB-CQYV",
+            "strength": "30MG/3ML(10MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "TECVAYLI",
+        "active_ingredients": [
+          {
+            "name": "TECLISTAMAB-CQYV",
+            "strength": "153MG/1.7ML(90MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20221025",
+    "sponsor": "JANSSEN BIOTECH",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-16T14:01:30.154211+00:00"
   },
   {
     "id": "NDA214801-1",
@@ -11807,6 +11882,46 @@
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
+    "id": "NDA208573-1",
+    "application_number": "NDA208573",
+    "products": [
+      {
+        "brand_name": "VENCLEXTA",
+        "active_ingredients": [
+          {
+            "name": "VENETOCLAX",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "VENCLEXTA",
+        "active_ingredients": [
+          {
+            "name": "VENETOCLAX",
+            "strength": "10MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "VENCLEXTA",
+        "active_ingredients": [
+          {
+            "name": "VENETOCLAX",
+            "strength": "50MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160411",
+    "sponsor": "ABBVIE",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-16T14:01:30.154211+00:00"
+  },
+  {
     "id": "NDA208215-1",
     "application_number": "NDA208215",
     "products": [
@@ -14826,6 +14941,64 @@
     "discovered_at": "2026-12-10T17:51:24.793665+00:00"
   },
   {
+    "id": "NDA021875-1",
+    "application_number": "NDA021875",
+    "products": [
+      {
+        "brand_name": "NUVIGIL",
+        "active_ingredients": [
+          {
+            "name": "ARMODAFINIL",
+            "strength": "150MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "NUVIGIL",
+        "active_ingredients": [
+          {
+            "name": "ARMODAFINIL",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "NUVIGIL",
+        "active_ingredients": [
+          {
+            "name": "ARMODAFINIL",
+            "strength": "250MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "NUVIGIL",
+        "active_ingredients": [
+          {
+            "name": "ARMODAFINIL",
+            "strength": "100MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**"
+          }
+        ]
+      },
+      {
+        "brand_name": "NUVIGIL",
+        "active_ingredients": [
+          {
+            "name": "ARMODAFINIL",
+            "strength": "200MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20070615",
+    "sponsor": "NUVO PHARMS",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-16T14:01:30.154211+00:00"
+  },
+  {
     "id": "BLA125166-1",
     "application_number": "BLA125166",
     "products": [
@@ -15533,6 +15706,133 @@
     "discovered_at": "2026-12-14T18:44:30.742251+00:00"
   },
   {
+    "id": "NDA021163-1",
+    "application_number": "NDA021163",
+    "products": [
+      {
+        "brand_name": "INFUVITE ADULT",
+        "active_ingredients": [
+          {
+            "name": "ALPHA-TOCOPHEROL ACETATE",
+            "strength": "2 IU/ML"
+          },
+          {
+            "name": "ASCORBIC ACID",
+            "strength": "40MG/ML"
+          },
+          {
+            "name": "BIOTIN",
+            "strength": "12MCG/ML"
+          },
+          {
+            "name": "CHOLECALCIFEROL",
+            "strength": "40 IU/ML"
+          },
+          {
+            "name": "CYANOCOBALAMIN",
+            "strength": "1MCG/ML"
+          },
+          {
+            "name": "DEXPANTHENOL",
+            "strength": "3MG/ML"
+          },
+          {
+            "name": "FOLIC ACID",
+            "strength": "120MCG/ML"
+          },
+          {
+            "name": "NIACINAMIDE",
+            "strength": "8MG/ML"
+          },
+          {
+            "name": "PYRIDOXINE HYDROCHLORIDE",
+            "strength": "1.2MG/ML"
+          },
+          {
+            "name": "RIBOFLAVIN 5'-PHOSPHATE SODIUM",
+            "strength": "0.72MG/ML"
+          },
+          {
+            "name": "THIAMINE HYDROCHLORIDE",
+            "strength": "1.2MG/ML"
+          },
+          {
+            "name": "VITAMIN A PALMITATE",
+            "strength": "660 IU/ML"
+          },
+          {
+            "name": "VITAMIN K",
+            "strength": "30MCG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "INFUVITE ADULT",
+        "active_ingredients": [
+          {
+            "name": "ALPHA-TOCOPHEROL ACETATE",
+            "strength": "2 IU/ML"
+          },
+          {
+            "name": "ASCORBIC ACID",
+            "strength": "40MG/ML"
+          },
+          {
+            "name": "BIOTIN",
+            "strength": "12MCG/ML"
+          },
+          {
+            "name": "CHOLECALCIFEROL",
+            "strength": "40 IU/ML"
+          },
+          {
+            "name": "CYANOCOBALAMIN",
+            "strength": "1MCG/ML"
+          },
+          {
+            "name": "DEXPANTHENOL",
+            "strength": "3MG/ML"
+          },
+          {
+            "name": "FOLIC ACID",
+            "strength": "120MCG/ML"
+          },
+          {
+            "name": "NIACINAMIDE",
+            "strength": "8MG/ML"
+          },
+          {
+            "name": "PYRIDOXINE HYDROCHLORIDE",
+            "strength": "1.2MG/ML"
+          },
+          {
+            "name": "RIBOFLAVIN 5'-PHOSPHATE SODIUM",
+            "strength": "0.72MG/ML"
+          },
+          {
+            "name": "THIAMINE HYDROCHLORIDE",
+            "strength": "1.2MG/ML"
+          },
+          {
+            "name": "VITAMIN A PALMITATE",
+            "strength": "660 IU/ML"
+          },
+          {
+            "name": "VITAMIN K",
+            "strength": "0.03MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20000518",
+    "sponsor": "SANDOZ CANADA INC",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-16T14:01:30.154211+00:00"
+  },
+  {
     "id": "NDA021131-1",
     "application_number": "NDA021131",
     "products": [
@@ -15752,6 +16052,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-18T03:50:12.693255+00:00"
+  },
+  {
+    "id": "NDA020717-1",
+    "application_number": "NDA020717",
+    "products": [
+      {
+        "brand_name": "PROVIGIL",
+        "active_ingredients": [
+          {
+            "name": "MODAFINIL",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "PROVIGIL",
+        "active_ingredients": [
+          {
+            "name": "MODAFINIL",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19981224",
+    "sponsor": "NUVO PHARMS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-16T14:01:30.154211+00:00"
   },
   {
     "id": "NDA020882-1",
