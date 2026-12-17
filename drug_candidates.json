@@ -264,6 +264,28 @@
     "discovered_at": "2026-12-15T22:46:32.189624+00:00"
   },
   {
+    "id": "ANDA220995-1",
+    "application_number": "ANDA220995",
+    "products": [
+      {
+        "brand_name": "FIDAXOMICIN",
+        "active_ingredients": [
+          {
+            "name": "FIDAXOMICIN",
+            "strength": "200MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261204",
+    "sponsor": "QILU PHARM HAINAN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-17T09:23:31.090856+00:00"
+  },
+  {
     "id": "BLA761377-2",
     "application_number": "BLA761377",
     "products": [
@@ -4619,6 +4641,73 @@
     "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
+    "id": "NDA220934-1",
+    "application_number": "NDA220934",
+    "products": [
+      {
+        "brand_name": "FOUNDAYO",
+        "active_ingredients": [
+          {
+            "name": "ORFORGLIPRON CALCIUM",
+            "strength": "EQ 2.5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOUNDAYO",
+        "active_ingredients": [
+          {
+            "name": "ORFORGLIPRON CALCIUM",
+            "strength": "EQ 14.5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOUNDAYO",
+        "active_ingredients": [
+          {
+            "name": "ORFORGLIPRON CALCIUM",
+            "strength": "EQ 5.5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOUNDAYO",
+        "active_ingredients": [
+          {
+            "name": "ORFORGLIPRON CALCIUM",
+            "strength": "EQ 0.8MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOUNDAYO",
+        "active_ingredients": [
+          {
+            "name": "ORFORGLIPRON CALCIUM",
+            "strength": "EQ 17.2MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOUNDAYO",
+        "active_ingredients": [
+          {
+            "name": "ORFORGLIPRON CALCIUM",
+            "strength": "EQ 9MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260401",
+    "sponsor": "ELI LILLY AND CO",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-17T09:23:31.090856+00:00"
+  },
+  {
     "id": "BLA761326-2",
     "application_number": "BLA761326",
     "products": [
@@ -6248,6 +6337,73 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "NDA216352-1",
+    "application_number": "NDA216352",
+    "products": [
+      {
+        "brand_name": "ERZOFRI",
+        "active_ingredients": [
+          {
+            "name": "PALIPERIDONE PALMITATE",
+            "strength": "117MG/0.75ML (117MG/0.75ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ERZOFRI",
+        "active_ingredients": [
+          {
+            "name": "PALIPERIDONE PALMITATE",
+            "strength": "39MG/0.25ML (39MG/0.25ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ERZOFRI",
+        "active_ingredients": [
+          {
+            "name": "PALIPERIDONE PALMITATE",
+            "strength": "351MG/2.25ML (156MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ERZOFRI",
+        "active_ingredients": [
+          {
+            "name": "PALIPERIDONE PALMITATE",
+            "strength": "156MG/ML (156MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ERZOFRI",
+        "active_ingredients": [
+          {
+            "name": "PALIPERIDONE PALMITATE",
+            "strength": "78MG/0.5ML (78MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ERZOFRI",
+        "active_ingredients": [
+          {
+            "name": "PALIPERIDONE PALMITATE",
+            "strength": "234MG/1.5ML (156MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240726",
+    "sponsor": "LUYE INNOMIND PHARMA",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-17T09:23:31.090856+00:00"
+  },
+  {
     "id": "BLA761378-1",
     "application_number": "BLA761378",
     "products": [
@@ -7042,6 +7198,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "BLA761204-1",
+    "application_number": "BLA761204",
+    "products": [
+      {
+        "brand_name": "POMBILITI",
+        "active_ingredients": [
+          {
+            "name": "CIPAGLUCOSIDASE ALFA-ATGA",
+            "strength": "105MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230928",
+    "sponsor": "AMICUS THERAP US",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-17T09:23:31.090856+00:00"
+  },
+  {
     "id": "NDA217064-1",
     "application_number": "NDA217064",
     "products": [
@@ -7102,6 +7280,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-02T05:00:22.553536+00:00"
+  },
+  {
+    "id": "BLA761328-1",
+    "application_number": "BLA761328",
+    "products": [
+      {
+        "brand_name": "BEYFORTUS",
+        "active_ingredients": [
+          {
+            "name": "NIRSEVIMAB-ALIP",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "BEYFORTUS",
+        "active_ingredients": [
+          {
+            "name": "NIRSEVIMAB-ALIP",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230717",
+    "sponsor": "ASTRAZENECA AB",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-17T09:23:31.090856+00:00"
   },
   {
     "id": "ANDA211157-1",
@@ -8234,6 +8443,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "BLA761228-1",
+    "application_number": "BLA761228",
+    "products": [
+      {
+        "brand_name": "KIMMTRAK",
+        "active_ingredients": [
+          {
+            "name": "TEBENTAFUSP-TEBN",
+            "strength": "100MCG/0.5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220125",
+    "sponsor": "IMMUNOCORE LTD",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-17T09:23:31.090856+00:00"
   },
   {
     "id": "NDA215499-1",
