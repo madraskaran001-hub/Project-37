@@ -7242,6 +7242,37 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "BLA761342-1",
+    "application_number": "BLA761342",
+    "products": [
+      {
+        "brand_name": "TALVEY",
+        "active_ingredients": [
+          {
+            "name": "TALQUETAMAB-TGVS",
+            "strength": "40MG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "TALVEY",
+        "active_ingredients": [
+          {
+            "name": "TALQUETAMAB-TGVS",
+            "strength": "3MG/1.5ML(2MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230809",
+    "sponsor": "JANSSEN BIOTECH",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-18T09:15:50.649849+00:00"
+  },
+  {
     "id": "NDA217369-2",
     "application_number": "NDA217369",
     "products": [
