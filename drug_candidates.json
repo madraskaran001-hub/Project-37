@@ -1,5 +1,73 @@
 [
   {
+    "id": "BLA761518-1",
+    "application_number": "BLA761518",
+    "products": [
+      {
+        "brand_name": "NYLASPEG",
+        "active_ingredients": [
+          {
+            "name": "PEGFILGRASTIM",
+            "strength": "6MG/0.6ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261215",
+    "sponsor": "QILU PHARMACEUTICAL CO., LTD.",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "BLA761479-1",
+    "application_number": "BLA761479",
+    "products": [],
+    "approval_date": "20261214",
+    "sponsor": "NOVARTIS PHARMS CORP",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "ANDA218658-1",
+    "application_number": "ANDA218658",
+    "products": [],
+    "approval_date": "20261214",
+    "sponsor": "ZYDUS PHARMS USA INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "NDA218679-1",
+    "application_number": "NDA218679",
+    "products": [
+      {
+        "brand_name": "KINDOSYS",
+        "active_ingredients": [
+          {
+            "name": "SODIUM DICHLOROACETATE",
+            "strength": "50MG/1ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261211",
+    "sponsor": "SAOL INTERNATIONAL DEVELOPMENT LIMITED",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "ANDA218803-1",
     "application_number": "ANDA218803",
     "products": [
@@ -5373,6 +5441,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "NDA219685-1",
+    "application_number": "NDA219685",
+    "products": [
+      {
+        "brand_name": "WAYRILZ",
+        "active_ingredients": [
+          {
+            "name": "RILZABRUTINIB",
+            "strength": "400MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250829",
+    "sponsor": "GENZYME CORP",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "ANDA219542-1",
     "application_number": "ANDA219542",
     "products": [
@@ -5648,6 +5738,55 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA208555-2",
+    "application_number": "ANDA208555",
+    "products": [
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "15MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "2.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "20MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "10MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250514",
+    "sponsor": "LUPIN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "NDA219616-1",
     "application_number": "NDA219616",
     "products": [
@@ -5920,6 +6059,55 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA208555-1",
+    "application_number": "ANDA208555",
+    "products": [
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "15MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "2.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "20MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIVAROXABAN",
+        "active_ingredients": [
+          {
+            "name": "RIVAROXABAN",
+            "strength": "10MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250303",
+    "sponsor": "LUPIN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
   },
   {
     "id": "ANDA213731-1",
@@ -9086,6 +9274,55 @@
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
   },
   {
+    "id": "ANDA214182-1",
+    "application_number": "ANDA214182",
+    "products": [
+      {
+        "brand_name": "EVEROLIMUS",
+        "active_ingredients": [
+          {
+            "name": "EVEROLIMUS",
+            "strength": "10MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "EVEROLIMUS",
+        "active_ingredients": [
+          {
+            "name": "EVEROLIMUS",
+            "strength": "5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "EVEROLIMUS",
+        "active_ingredients": [
+          {
+            "name": "EVEROLIMUS",
+            "strength": "7.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "EVEROLIMUS",
+        "active_ingredients": [
+          {
+            "name": "EVEROLIMUS",
+            "strength": "2.5MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210211",
+    "sponsor": "BIOCON PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "NDA214096-1",
     "application_number": "NDA214096",
     "products": [
@@ -9493,6 +9730,143 @@
     "discovered_at": "2026-11-21T03:45:55.434379+00:00"
   },
   {
+    "id": "ANDA203424-1",
+    "application_number": "ANDA203424",
+    "products": [
+      {
+        "brand_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "50MG"
+          },
+          {
+            "name": "ENTACAPONE",
+            "strength": "200MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "31.25MG"
+          },
+          {
+            "name": "ENTACAPONE",
+            "strength": "200MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "125MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "18.75MG"
+          },
+          {
+            "name": "ENTACAPONE",
+            "strength": "200MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "75MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "37.5MG"
+          },
+          {
+            "name": "ENTACAPONE",
+            "strength": "200MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "150MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "25MG"
+          },
+          {
+            "name": "ENTACAPONE",
+            "strength": "200MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "12.5MG"
+          },
+          {
+            "name": "ENTACAPONE",
+            "strength": "200MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "50MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200813",
+    "sponsor": "PHARMOBEDIENT",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "BLA761154-1",
+    "application_number": "BLA761154",
+    "products": [
+      {
+        "brand_name": "HULIO",
+        "active_ingredients": [
+          {
+            "name": "ADALIMUMAB-FKJP",
+            "strength": "20MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200706",
+    "sponsor": "MYLAN PHARMS INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "ANDA208317-1",
     "application_number": "ANDA208317",
     "products": [
@@ -9663,6 +10037,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "ANDA213651-1",
+    "application_number": "ANDA213651",
+    "products": [
+      {
+        "brand_name": "METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "500MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "METFORMIN HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "METFORMIN HYDROCHLORIDE",
+            "strength": "1GM"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200409",
+    "sponsor": "AJANTA PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
   },
   {
     "id": "ANDA211099-1",
@@ -12267,6 +12672,28 @@
     "discovered_at": "2026-12-03T05:03:17.360813+00:00"
   },
   {
+    "id": "ANDA204536-1",
+    "application_number": "ANDA204536",
+    "products": [
+      {
+        "brand_name": "LINEZOLID",
+        "active_ingredients": [
+          {
+            "name": "LINEZOLID",
+            "strength": "600MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20151221",
+    "sponsor": "AMNEAL PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "ANDA201406-1",
     "application_number": "ANDA201406",
     "products": [
@@ -13963,6 +14390,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA091657-1",
+    "application_number": "ANDA091657",
+    "products": [
+      {
+        "brand_name": "TRANEXAMIC ACID",
+        "active_ingredients": [
+          {
+            "name": "TRANEXAMIC ACID",
+            "strength": "100MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20111103",
+    "sponsor": "MYLAN INSTITUTIONAL",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "ANDA091415-1",
     "application_number": "ANDA091415",
     "products": [
@@ -15398,6 +15847,37 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "ANDA065234-1",
+    "application_number": "ANDA065234",
+    "products": [
+      {
+        "brand_name": "CEPHALEXIN",
+        "active_ingredients": [
+          {
+            "name": "CEPHALEXIN",
+            "strength": "EQ 250MG BASE/5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "CEPHALEXIN",
+        "active_ingredients": [
+          {
+            "name": "CEPHALEXIN",
+            "strength": "EQ 125MG BASE/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20050817",
+    "sponsor": "LUPIN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "NDA021845-1",
     "application_number": "NDA021845",
     "products": [
@@ -15418,6 +15898,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
+    "id": "ANDA040572-1",
+    "application_number": "ANDA040572",
+    "products": [
+      {
+        "brand_name": "DEXAMETHASONE SODIUM PHOSPHATE",
+        "active_ingredients": [
+          {
+            "name": "DEXAMETHASONE SODIUM PHOSPHATE",
+            "strength": "EQ 10MG PHOSPHATE/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20050422",
+    "sponsor": "FRESENIUS KABI USA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
   },
   {
     "id": "NDA021446-1",
@@ -15684,6 +16186,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-02T05:00:22.553536+00:00"
+  },
+  {
+    "id": "ANDA040491-1",
+    "application_number": "ANDA040491",
+    "products": [
+      {
+        "brand_name": "DEXAMETHASONE SODIUM PHOSPHATE PRESERVATIVE FREE",
+        "active_ingredients": [
+          {
+            "name": "DEXAMETHASONE SODIUM PHOSPHATE",
+            "strength": "EQ 10MG PHOSPHATE/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20030411",
+    "sponsor": "FRESENIUS KABI USA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
   },
   {
     "id": "ANDA075416-1",
@@ -16599,6 +17123,28 @@
     "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
+    "id": "NDA020380-1",
+    "application_number": "NDA020380",
+    "products": [
+      {
+        "brand_name": "DIFFERIN",
+        "active_ingredients": [
+          {
+            "name": "ADAPALENE",
+            "strength": "0.1%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19960531",
+    "sponsor": "GALDERMA LABS LP",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
     "id": "ANDA074524-1",
     "application_number": "ANDA074524",
     "products": [
@@ -16712,6 +17258,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "ANDA074170-1",
+    "application_number": "ANDA074170",
+    "products": [
+      {
+        "brand_name": "AMANTADINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "AMANTADINE HYDROCHLORIDE",
+            "strength": "50MG/5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19941028",
+    "sponsor": "AUROBINDO PHARMA USA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-19T08:57:21.803022+00:00"
   },
   {
     "id": "NDA020235-1",
