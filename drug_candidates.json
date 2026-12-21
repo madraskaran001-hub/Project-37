@@ -6432,6 +6432,28 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA217559-1",
+    "application_number": "ANDA217559",
+    "products": [
+      {
+        "brand_name": "THIOTEPA",
+        "active_ingredients": [
+          {
+            "name": "THIOTEPA",
+            "strength": "15MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240820",
+    "sponsor": "REGCON HOLDINGS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-21T10:13:10.314883+00:00"
+  },
+  {
     "id": "NDA219008-1",
     "application_number": "NDA219008",
     "products": [
@@ -8335,6 +8357,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-19T03:51:55.543094+00:00"
+  },
+  {
+    "id": "NDA215039-1",
+    "application_number": "NDA215039",
+    "products": [
+      {
+        "brand_name": "VIJOICE",
+        "active_ingredients": [
+          {
+            "name": "ALPELISIB",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "VIJOICE",
+        "active_ingredients": [
+          {
+            "name": "ALPELISIB",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "VIJOICE",
+        "active_ingredients": [
+          {
+            "name": "ALPELISIB",
+            "strength": "125MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220405",
+    "sponsor": "NOVARTIS",
+    "classification": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-21T10:13:10.314883+00:00"
   },
   {
     "id": "ANDA204921-1",
