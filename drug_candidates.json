@@ -1,5 +1,49 @@
 [
   {
+    "id": "ANDA215539-1",
+    "application_number": "ANDA215539",
+    "products": [
+      {
+        "brand_name": "DAPSONE",
+        "active_ingredients": [
+          {
+            "name": "DAPSONE",
+            "strength": "7.5%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261216",
+    "sponsor": "ENCUBE",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
+    "id": "ANDA214724-1",
+    "application_number": "ANDA214724",
+    "products": [
+      {
+        "brand_name": "PACLITAXEL",
+        "active_ingredients": [
+          {
+            "name": "PACLITAXEL",
+            "strength": "100MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261216",
+    "sponsor": "DR REDDYS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "BLA761518-1",
     "application_number": "BLA761518",
     "products": [
@@ -44,6 +88,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "ANDA215844-1",
+    "application_number": "ANDA215844",
+    "products": [
+      {
+        "brand_name": "TERIPARATIDE",
+        "active_ingredients": [
+          {
+            "name": "TERIPARATIDE",
+            "strength": "0.56MG/2.24ML (0.25MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261214",
+    "sponsor": "ORBICULAR",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "NDA218679-1",
@@ -4560,6 +4626,117 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "NDA220736-1",
+    "application_number": "NDA220736",
+    "products": [
+      {
+        "brand_name": "DIFFERIN EPIDUO ACNE GEL (ADAPALENE AND BENZOYL PEROXIDE)",
+        "active_ingredients": [
+          {
+            "name": "ADAPALENE, BENZOYL PEROXIDE",
+            "strength": "45G"
+          }
+        ]
+      },
+      {
+        "brand_name": "DIFFERIN EPIDUO ACNE GEL (ADAPALENE AND BENZOYL PEROXIDE)",
+        "active_ingredients": [
+          {
+            "name": "ADAPALENE, BENZOYL PEROXIDE",
+            "strength": "15G"
+          }
+        ]
+      },
+      {
+        "brand_name": "DIFFERIN EPIDUO ACNE GEL (ADAPALENE AND BENZOYL PEROXIDE)",
+        "active_ingredients": [
+          {
+            "name": "ADAPALENE, BENZOYL PEROXIDE",
+            "strength": "30G"
+          }
+        ]
+      },
+      {
+        "brand_name": "DIFFERIN EPIDUO",
+        "active_ingredients": [
+          {
+            "name": "ADAPALENE",
+            "strength": "0.1%"
+          },
+          {
+            "name": "BENZOYL PEROXIDE",
+            "strength": "2.5%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260522",
+    "sponsor": "GALDERMA LABS LP",
+    "classification": "Type 8 - Partial Rx to OTC Switch",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
+    "id": "NDA217180-1",
+    "application_number": "NDA217180",
+    "products": [
+      {
+        "brand_name": "JAKAFI XR",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 44MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI XR",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 22MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI XR",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 55MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI XR",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 33MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI XR",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 11MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260501",
+    "sponsor": "INCYTE CORP",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "ANDA207694-1",
     "application_number": "ANDA207694",
     "products": [
@@ -5058,6 +5235,55 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA218316-1",
+    "application_number": "NDA218316",
+    "products": [
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "9MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "1.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "25MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "4MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20251222",
+    "sponsor": "NOVO",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "NDA219083-1",
@@ -6212,6 +6438,58 @@
     "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
+    "id": "ANDA218939-1",
+    "application_number": "ANDA218939",
+    "products": [
+      {
+        "brand_name": "CARBIDOPA AND LEVODOPA",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "25MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "250MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CARBIDOPA AND LEVODOPA",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "10MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CARBIDOPA AND LEVODOPA",
+        "active_ingredients": [
+          {
+            "name": "CARBIDOPA",
+            "strength": "25MG"
+          },
+          {
+            "name": "LEVODOPA",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250114",
+    "sponsor": "ASCENT PHARMS INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "ANDA218492-1",
     "application_number": "ANDA218492",
     "products": [
@@ -6760,6 +7038,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA218466-1",
+    "application_number": "NDA218466",
+    "products": [
+      {
+        "brand_name": "VIJOICE",
+        "active_ingredients": [
+          {
+            "name": "ALPELISIB",
+            "strength": "50MG/PACKET"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240424",
+    "sponsor": "NOVARTIS",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "NDA218591-1",
     "application_number": "NDA218591",
     "products": [
@@ -7122,6 +7422,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "BLA761255-2",
+    "application_number": "BLA761255",
+    "products": [
+      {
+        "brand_name": "IDACIO",
+        "active_ingredients": [
+          {
+            "name": "ADALIMUMAB-AACF",
+            "strength": "40MG/0.8ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240105",
+    "sponsor": "FRESENIUS KABI USA",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "BLA761198-1",
@@ -7578,6 +7900,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "NDA215830-1",
+    "application_number": "NDA215830",
+    "products": [
+      {
+        "brand_name": "LITFULO",
+        "active_ingredients": [
+          {
+            "name": "RITLECITINIB TOSYLATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230623",
+    "sponsor": "PFIZER",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "ANDA209253-1",
@@ -8071,6 +8415,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
+  },
+  {
+    "id": "BLA761255-1",
+    "application_number": "BLA761255",
+    "products": [
+      {
+        "brand_name": "IDACIO",
+        "active_ingredients": [
+          {
+            "name": "ADALIMUMAB-AACF",
+            "strength": "40MG/0.8ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20221213",
+    "sponsor": "FRESENIUS KABI USA",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "BLA761310-1",
@@ -8746,6 +9112,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-17T09:23:31.090856+00:00"
+  },
+  {
+    "id": "NDA213871-1",
+    "application_number": "NDA213871",
+    "products": [
+      {
+        "brand_name": "CIBINQO",
+        "active_ingredients": [
+          {
+            "name": "ABROCITINIB",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CIBINQO",
+        "active_ingredients": [
+          {
+            "name": "ABROCITINIB",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CIBINQO",
+        "active_ingredients": [
+          {
+            "name": "ABROCITINIB",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220114",
+    "sponsor": "PFIZER",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "NDA215499-1",
@@ -9499,6 +9905,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "ANDA210696-1",
+    "application_number": "ANDA210696",
+    "products": [
+      {
+        "brand_name": "PHENYLEPHRINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "PHENYLEPHRINE HYDROCHLORIDE",
+            "strength": "10MG/ML (10MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210107",
+    "sponsor": "EUGIA PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "NDA214621-1",
     "application_number": "NDA214621",
     "products": [
@@ -9590,6 +10018,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "NDA213082-1",
+    "application_number": "NDA213082",
+    "products": [
+      {
+        "brand_name": "XELJANZ",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 1MG BASE/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200925",
+    "sponsor": "PFIZER",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "ANDA213813-1",
@@ -10070,6 +10520,28 @@
     "discovered_at": "2026-12-02T05:00:22.553536+00:00"
   },
   {
+    "id": "BLA761145-1",
+    "application_number": "BLA761145",
+    "products": [
+      {
+        "brand_name": "DARZALEX FASPRO",
+        "active_ingredients": [
+          {
+            "name": "DARATUMUMAB AND HYALURONIDASE-FIHJ",
+            "strength": "120MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200501",
+    "sponsor": "JANSSEN BIOTECH",
+    "classification": "Type 3 - New Dosage Form and Type 4 - New Combination",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "ANDA207798-1",
     "application_number": "ANDA207798",
     "products": [
@@ -10480,6 +10952,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-27T03:54:53.363710+00:00"
+  },
+  {
+    "id": "NDA212327-1",
+    "application_number": "NDA212327",
+    "products": [
+      {
+        "brand_name": "INREBIC",
+        "active_ingredients": [
+          {
+            "name": "FEDRATINIB HYDROCHLORIDE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190816",
+    "sponsor": "BRISTOL-MYERS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "ANDA210476-1",
@@ -11503,6 +11997,46 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA207924-1",
+    "application_number": "NDA207924",
+    "products": [
+      {
+        "brand_name": "OLUMIANT",
+        "active_ingredients": [
+          {
+            "name": "BARICITINIB",
+            "strength": "1MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OLUMIANT",
+        "active_ingredients": [
+          {
+            "name": "BARICITINIB",
+            "strength": "4MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OLUMIANT",
+        "active_ingredients": [
+          {
+            "name": "BARICITINIB",
+            "strength": "2MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20180531",
+    "sponsor": "ELI LILLY AND CO",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "ANDA206812-1",
     "application_number": "ANDA206812",
     "products": [
@@ -12231,6 +12765,32 @@
     "discovered_at": "2026-12-05T03:55:34.024006+00:00"
   },
   {
+    "id": "BLA208673-1",
+    "application_number": "BLA208673",
+    "products": [
+      {
+        "brand_name": "SOLIQUA 100/33",
+        "active_ingredients": [
+          {
+            "name": "INSULIN GLARGINE",
+            "strength": "300 UNITS/3ML"
+          },
+          {
+            "name": "LIXISENATIDE",
+            "strength": "99MCG/3ML (100 UNITS/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20161121",
+    "sponsor": "SANOFI-AVENTIS US",
+    "classification": "Type 4 - New Combination",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "NDA208464-1",
     "application_number": "NDA208464",
     "products": [
@@ -12712,6 +13272,37 @@
     "discovered_at": "2026-12-11T19:08:29.336692+00:00"
   },
   {
+    "id": "NDA208246-1",
+    "application_number": "NDA208246",
+    "products": [
+      {
+        "brand_name": "XELJANZ XR",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 11MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "XELJANZ XR",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 22MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160223",
+    "sponsor": "PFIZER",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "ANDA205035-1",
     "application_number": "ANDA205035",
     "products": [
@@ -12793,6 +13384,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA205573-1",
+    "application_number": "ANDA205573",
+    "products": [
+      {
+        "brand_name": "ITRACONAZOLE",
+        "active_ingredients": [
+          {
+            "name": "ITRACONAZOLE",
+            "strength": "10MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20151030",
+    "sponsor": "AMNEAL PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "ANDA206336-1",
@@ -13915,6 +14528,37 @@
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
+    "id": "NDA203214-1",
+    "application_number": "NDA203214",
+    "products": [
+      {
+        "brand_name": "XELJANZ",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "XELJANZ",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20121106",
+    "sponsor": "PF PRISM CV",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
     "id": "NDA203752-1",
     "application_number": "NDA203752",
     "products": [
@@ -14450,6 +15094,64 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA202192-1",
+    "application_number": "NDA202192",
+    "products": [
+      {
+        "brand_name": "JAKAFI",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 15MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "JAKAFI",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20111116",
+    "sponsor": "INCYTE CORP",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
     "id": "ANDA091657-1",
