@@ -1,5 +1,107 @@
 [
   {
+    "id": "ANDA220918-1",
+    "application_number": "ANDA220918",
+    "products": [
+      {
+        "brand_name": "DIFELIKEFALIN ACETATE",
+        "active_ingredients": [
+          {
+            "name": "DIFELIKEFALIN ACETATE",
+            "strength": "EQ 0.065MG BASE/1.3ML (EQ 0.05MG BASE/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261217",
+    "sponsor": "GLAND",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "ANDA221170-1",
+    "application_number": "ANDA221170",
+    "products": [
+      {
+        "brand_name": "OFLOXACIN",
+        "active_ingredients": [
+          {
+            "name": "OFLOXACIN",
+            "strength": "0.3%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261217",
+    "sponsor": "GLAND",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "ANDA211127-1",
+    "application_number": "ANDA211127",
+    "products": [
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "0.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "2MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "1MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "2.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "RIOCIGUAT",
+        "active_ingredients": [
+          {
+            "name": "RIOCIGUAT",
+            "strength": "1.5MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261217",
+    "sponsor": "ALEMBIC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "ANDA215539-1",
     "application_number": "ANDA215539",
     "products": [
@@ -42,6 +144,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
+    "id": "ANDA218955-1",
+    "application_number": "ANDA218955",
+    "products": [
+      {
+        "brand_name": "GLUCAGON",
+        "active_ingredients": [
+          {
+            "name": "GLUCAGON HYDROCHLORIDE",
+            "strength": "EQ 1MG BASE/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261216",
+    "sponsor": "NANJING KING FRIEND",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "BLA761518-1",
@@ -132,6 +256,68 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "ANDA218503-1",
+    "application_number": "ANDA218503",
+    "products": [
+      {
+        "brand_name": "ESOMEPRAZOLE MAGNESIUM",
+        "active_ingredients": [
+          {
+            "name": "ESOMEPRAZOLE MAGNESIUM",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261210",
+    "sponsor": "ANNORA PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "ANDA219005-1",
+    "application_number": "ANDA219005",
+    "products": [
+      {
+        "brand_name": "OCTREOTIDE ACETATE",
+        "active_ingredients": [
+          {
+            "name": "OCTREOTIDE ACETATE",
+            "strength": "EQ 20MG BASE/VIAL"
+          }
+        ]
+      },
+      {
+        "brand_name": "OCTREOTIDE ACETATE",
+        "active_ingredients": [
+          {
+            "name": "OCTREOTIDE ACETATE",
+            "strength": "EQ 30MG BASE/VIAL"
+          }
+        ]
+      },
+      {
+        "brand_name": "OCTREOTIDE ACETATE",
+        "active_ingredients": [
+          {
+            "name": "OCTREOTIDE ACETATE",
+            "strength": "EQ 10MG BASE/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261209",
+    "sponsor": "QILU",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "ANDA218803-1",
@@ -4520,6 +4706,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA220106-1",
+    "application_number": "NDA220106",
+    "products": [
+      {
+        "brand_name": "LISRAYA",
+        "active_ingredients": [
+          {
+            "name": "BREPOCITINIB TOSYLATE",
+            "strength": "EQ 30MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20260827",
+    "sponsor": "PRIOVANT THERAP",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "BLA761530-1",
     "application_number": "BLA761530",
     "products": [
@@ -5335,6 +5543,50 @@
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
   },
   {
+    "id": "BLA761457-1",
+    "application_number": "BLA761457",
+    "products": [
+      {
+        "brand_name": "OZILTUS",
+        "active_ingredients": [
+          {
+            "name": "DENOSUMAB-MOBZ",
+            "strength": "120MG/1.7ML (70MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20251219",
+    "sponsor": "AMNEAL PHARMS LLC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "BLA761456-1",
+    "application_number": "BLA761456",
+    "products": [
+      {
+        "brand_name": "BONCRESA",
+        "active_ingredients": [
+          {
+            "name": "DENOSUMAB-MOBZ",
+            "strength": "60MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20251219",
+    "sponsor": "AMNEAL PHARMS LLC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "BLA761433-1",
     "application_number": "BLA761433",
     "products": [
@@ -6079,6 +6331,59 @@
     "discovered_at": "2026-11-28T03:50:27.720296+00:00"
   },
   {
+    "id": "BLA761373-2",
+    "application_number": "BLA761373",
+    "products": [
+      {
+        "brand_name": "PYZCHIVA",
+        "active_ingredients": [
+          {
+            "name": "USTEKINUMAB-TTWE",
+            "strength": "45MG/0.5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "PYZCHIVA",
+        "active_ingredients": [
+          {
+            "name": "USTEKINUMAB-TTWE",
+            "strength": "90MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250430",
+    "sponsor": "SAMSUNG BIOEPIS CO LTD",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "BLA761425-2",
+    "application_number": "BLA761425",
+    "products": [
+      {
+        "brand_name": "PYZCHIVA",
+        "active_ingredients": [
+          {
+            "name": "USTEKINUMAB-TTWE",
+            "strength": "130MG/26ML(5MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250430",
+    "sponsor": "SAMSUNG BIOEPIS CO LTD",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "ANDA219145-1",
     "application_number": "ANDA219145",
     "products": [
@@ -6592,6 +6897,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA216540-1",
+    "application_number": "NDA216540",
+    "products": [
+      {
+        "brand_name": "ATTRUBY",
+        "active_ingredients": [
+          {
+            "name": "ACORAMIDIS HYDROCHLORIDE",
+            "strength": "EQ 356MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20241122",
+    "sponsor": "BRIDGEBIO PHARMA",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "ANDA215899-1",
     "application_number": "ANDA215899",
     "products": [
@@ -6612,6 +6939,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "BLA761365-1",
+    "application_number": "BLA761365",
+    "products": [
+      {
+        "brand_name": "VYLOY",
+        "active_ingredients": [
+          {
+            "name": "ZOLBETUXIMAB-CLZB",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20241018",
+    "sponsor": "ASTELLAS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "BLA761369-1",
@@ -6912,6 +7261,59 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-16T04:00:39.904280+00:00"
+  },
+  {
+    "id": "BLA761373-1",
+    "application_number": "BLA761373",
+    "products": [
+      {
+        "brand_name": "PYZCHIVA",
+        "active_ingredients": [
+          {
+            "name": "USTEKINUMAB-TTWE",
+            "strength": "45MG/0.5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "PYZCHIVA",
+        "active_ingredients": [
+          {
+            "name": "USTEKINUMAB-TTWE",
+            "strength": "90MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240628",
+    "sponsor": "SAMSUNG BIOEPIS CO LTD",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "BLA761425-1",
+    "application_number": "BLA761425",
+    "products": [
+      {
+        "brand_name": "PYZCHIVA",
+        "active_ingredients": [
+          {
+            "name": "USTEKINUMAB-TTWE",
+            "strength": "130MG/26ML(5MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240628",
+    "sponsor": "SAMSUNG BIOEPIS CO LTD",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "ANDA209266-1",
@@ -7752,6 +8154,28 @@
     "discovered_at": "2026-12-17T09:23:31.090856+00:00"
   },
   {
+    "id": "NDA215211-1",
+    "application_number": "NDA215211",
+    "products": [
+      {
+        "brand_name": "OPFOLDA",
+        "active_ingredients": [
+          {
+            "name": "MIGLUSTAT",
+            "strength": "65MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230928",
+    "sponsor": "AMICUS THERAP US",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "NDA217064-1",
     "application_number": "NDA217064",
     "products": [
@@ -7772,6 +8196,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA216873-1",
+    "application_number": "NDA216873",
+    "products": [
+      {
+        "brand_name": "OJJAARA",
+        "active_ingredients": [
+          {
+            "name": "MOMELOTINIB DIHYDROCHLORIDE",
+            "strength": "EQ 200MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "OJJAARA",
+        "active_ingredients": [
+          {
+            "name": "MOMELOTINIB DIHYDROCHLORIDE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "OJJAARA",
+        "active_ingredients": [
+          {
+            "name": "MOMELOTINIB DIHYDROCHLORIDE",
+            "strength": "EQ 150MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230915",
+    "sponsor": "GLAXOSMITHKLINE",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "BLA761342-1",
@@ -8606,6 +9070,46 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "NDA214410-2",
+    "application_number": "NDA214410",
+    "products": [
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "30MG/PACKET"
+          }
+        ]
+      },
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "40MG/PACKET"
+          }
+        ]
+      },
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "2MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220811",
+    "sponsor": "GENENTECH INC",
+    "classification": "Efficacy",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "BLA761262-1",
     "application_number": "BLA761262",
     "products": [
@@ -8812,6 +9316,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "NDA208712-1",
+    "application_number": "NDA208712",
+    "products": [
+      {
+        "brand_name": "VONJO",
+        "active_ingredients": [
+          {
+            "name": "PACRITINIB CITRATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220228",
+    "sponsor": "SOBI",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "BLA761082-1",
@@ -9353,6 +9879,28 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA215309-1",
+    "application_number": "NDA215309",
+    "products": [
+      {
+        "brand_name": "OPZELURA",
+        "active_ingredients": [
+          {
+            "name": "RUXOLITINIB PHOSPHATE",
+            "strength": "EQ 1.5% BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210921",
+    "sponsor": "INCYTE CORP",
+    "classification": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "BLA761202-1",
     "application_number": "BLA761202",
     "products": [
@@ -9457,6 +10005,127 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-21T03:45:55.434379+00:00"
+  },
+  {
+    "id": "NDA215256-1",
+    "application_number": "NDA215256",
+    "products": [
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "1MG/0.5ML (1MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "0.25MG/0.5ML (0.25MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "2.4MG/0.75ML (2.4MG/0.75ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "2.4MG/0.75ML (2.4MG/0.75ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "1MG/0.5ML (1MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "0.25MG/0.5ML (0.25MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "0.5MG/0.5ML (0.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY HD",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "7.2MG/0.75ML (7.2MG/0.75ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY FLEXTOUCH",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "9.6MG/3ML (3.2MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "1.7MG/0.75ML (1.7MG/0.75ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "1.7MG/0.75ML (1.7MG/0.75ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "WEGOVY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "0.5MG/0.5ML (0.5MG/0.5ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210604",
+    "sponsor": "NOVO",
+    "classification": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "ANDA213248-1",
@@ -9987,6 +10656,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
+  },
+  {
+    "id": "NDA214410-1",
+    "application_number": "NDA214410",
+    "products": [
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "30MG/PACKET"
+          }
+        ]
+      },
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "40MG/PACKET"
+          }
+        ]
+      },
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "2MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20201123",
+    "sponsor": "GENENTECH INC",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "NDA213969-1",
@@ -11773,6 +12482,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA210854-1",
+    "application_number": "NDA210854",
+    "products": [
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "40MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "80MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "XOFLUZA",
+        "active_ingredients": [
+          {
+            "name": "BALOXAVIR MARBOXIL",
+            "strength": "20MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20181024",
+    "sponsor": "GENENTECH INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "NDA211651-1",
@@ -14719,6 +15468,55 @@
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
+    "id": "ANDA200221-1",
+    "application_number": "ANDA200221",
+    "products": [
+      {
+        "brand_name": "OLANZAPINE",
+        "active_ingredients": [
+          {
+            "name": "OLANZAPINE",
+            "strength": "15MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OLANZAPINE",
+        "active_ingredients": [
+          {
+            "name": "OLANZAPINE",
+            "strength": "5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OLANZAPINE",
+        "active_ingredients": [
+          {
+            "name": "OLANZAPINE",
+            "strength": "20MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "OLANZAPINE",
+        "active_ingredients": [
+          {
+            "name": "OLANZAPINE",
+            "strength": "10MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20120912",
+    "sponsor": "JUBILANT GENERICS",
+    "classification": "Not Applicable",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "BLA125418-1",
     "application_number": "BLA125418",
     "products": [
@@ -15023,6 +15821,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-15T22:46:32.189624+00:00"
+  },
+  {
+    "id": "ANDA077159-1",
+    "application_number": "ANDA077159",
+    "products": [
+      {
+        "brand_name": "IRBESARTAN",
+        "active_ingredients": [
+          {
+            "name": "IRBESARTAN",
+            "strength": "300MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "IRBESARTAN",
+        "active_ingredients": [
+          {
+            "name": "IRBESARTAN",
+            "strength": "75MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "IRBESARTAN",
+        "active_ingredients": [
+          {
+            "name": "IRBESARTAN",
+            "strength": "150MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20120330",
+    "sponsor": "TEVA PHARMS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "ANDA202227-1",
@@ -15915,6 +16753,28 @@
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
   },
   {
+    "id": "NDA022341-1",
+    "application_number": "NDA022341",
+    "products": [
+      {
+        "brand_name": "VICTOZA",
+        "active_ingredients": [
+          {
+            "name": "LIRAGLUTIDE",
+            "strength": "18MG/3ML (6MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20100125",
+    "sponsor": "NOVO NORDISK INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "NDA022488-1",
     "application_number": "NDA022488",
     "products": [
@@ -16068,6 +16928,46 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-02T05:00:22.553536+00:00"
+  },
+  {
+    "id": "ANDA078327-1",
+    "application_number": "ANDA078327",
+    "products": [
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20090810",
+    "sponsor": "AUROBINDO PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "NDA021918-1",
@@ -16797,6 +17697,55 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "BLA021211-1",
+    "application_number": "BLA021211",
+    "products": [
+      {
+        "brand_name": "FOLLISTIM AQ",
+        "active_ingredients": [
+          {
+            "name": "FOLLITROPIN ALFA/BETA",
+            "strength": "150 IU/0.18ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOLLISTIM AQ",
+        "active_ingredients": [
+          {
+            "name": "FOLLITROPIN ALFA/BETA",
+            "strength": "300 IU/0.36ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOLLISTIM AQ",
+        "active_ingredients": [
+          {
+            "name": "FOLLITROPIN ALFA/BETA",
+            "strength": "900 IU/1.08ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "FOLLISTIM AQ",
+        "active_ingredients": [
+          {
+            "name": "FOLLITROPIN ALFA/BETA",
+            "strength": "600 IU/0.72ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20040323",
+    "sponsor": "ORGANON USA LLC",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
     "id": "ANDA076019-1",
     "application_number": "ANDA076019",
     "products": [
@@ -17012,6 +17961,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
+  },
+  {
+    "id": "NDA021212-1",
+    "application_number": "NDA021212",
+    "products": [
+      {
+        "brand_name": "CAVERJECT IMPULSE",
+        "active_ingredients": [
+          {
+            "name": "ALPROSTADIL",
+            "strength": "0.01MG/VIAL"
+          }
+        ]
+      },
+      {
+        "brand_name": "CAVERJECT IMPULSE",
+        "active_ingredients": [
+          {
+            "name": "ALPROSTADIL",
+            "strength": "0.02MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20020611",
+    "sponsor": "PFIZER",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
     "id": "NDA021266-1",
