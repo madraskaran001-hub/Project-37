@@ -1,5 +1,17 @@
 [
   {
+    "id": "NDA218328-1",
+    "application_number": "NDA218328",
+    "products": [],
+    "approval_date": "20261218",
+    "sponsor": "SEASONS BIOTECHNOLOGY (TAIZHOU) CO LTD",
+    "classification": "Type 2 - New Active Ingredient and Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
+  },
+  {
     "id": "ANDA220918-1",
     "application_number": "ANDA220918",
     "products": [
@@ -102,6 +114,64 @@
     "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
+    "id": "NDA220573-1",
+    "application_number": "NDA220573",
+    "products": [
+      {
+        "brand_name": "GLEMWAY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE, CAGRILINTIDE",
+            "strength": "2.4MG/2.4MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "GLEMWAY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE, CAGRILINTIDE",
+            "strength": "1MG/1MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "GLEMWAY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE, CAGRILINTIDE",
+            "strength": "0.25MG/0.25MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "GLEMWAY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE, CAGRILINTIDE",
+            "strength": "1.7MG/1.7MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "GLEMWAY",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE, CAGRILINTIDE",
+            "strength": "0.5MG/0.5MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261217",
+    "sponsor": "NOVO NORDISK INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
+  },
+  {
     "id": "ANDA215539-1",
     "application_number": "ANDA215539",
     "products": [
@@ -188,6 +258,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "ANDA212943-2",
+    "application_number": "ANDA212943",
+    "products": [
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261215",
+    "sponsor": "AJANTA PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
   },
   {
     "id": "BLA761479-1",
@@ -278,6 +379,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "ANDA217944-1",
+    "application_number": "ANDA217944",
+    "products": [
+      {
+        "brand_name": "PROGESTERONE",
+        "active_ingredients": [
+          {
+            "name": "PROGESTERONE",
+            "strength": "8%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261210",
+    "sponsor": "ENCUBE",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
   },
   {
     "id": "ANDA219005-1",
@@ -7950,6 +8073,235 @@
     "discovered_at": "2026-12-12T17:50:58.154700+00:00"
   },
   {
+    "id": "NDA217806-1",
+    "application_number": "NDA217806",
+    "products": [
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "60MG/2.4ML (25MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "60MG/2.4ML (25MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "40MG/2.4ML (16.7MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "5MG/0.5ML (5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "40MG/2.4ML (16.7MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "20MG/2.4ML (8.33MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "15MG/0.5ML (15MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "20MG/2.4ML (8.33MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "15MG/0.5ML (15MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/0.5ML (10MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/0.5ML (10MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "5MG/0.5ML (5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/2.4ML (4.17MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "50MG/2.4ML (20.8MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "7.5MG/0.5ML (7.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "50MG/2.4ML (20.8MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "30MG/2.4ML (12.5MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "2.5MG/0.5ML (2.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "30MG/2.4ML (12.5MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/2.4ML (4.17MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "12.5MG/0.5ML (12.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "12.5MG/0.5ML (12.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "7.5MG/0.5ML (7.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "ZEPBOUND (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "2.5MG/0.5ML (2.5MG/0.5ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20231108",
+    "sponsor": "ELI LILLY AND CO",
+    "classification": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
+  },
+  {
     "id": "BLA761349-1",
     "application_number": "BLA761349",
     "products": [
@@ -9009,6 +9361,28 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "NDA214958-1",
+    "application_number": "NDA214958",
+    "products": [
+      {
+        "brand_name": "SOTYKTU",
+        "active_ingredients": [
+          {
+            "name": "DEUCRAVACITINIB",
+            "strength": "6MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220909",
+    "sponsor": "BRISTOL",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
+  },
+  {
     "id": "ANDA213284-1",
     "application_number": "ANDA213284",
     "products": [
@@ -9176,6 +9550,235 @@
     "discovered_at": "2026-11-18T03:50:12.693255+00:00"
   },
   {
+    "id": "NDA215866-1",
+    "application_number": "NDA215866",
+    "products": [
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "60MG/2.4ML (25MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "60MG/2.4ML (25MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "40MG/2.4ML (16.7MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "5MG/0.5ML (5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "40MG/2.4ML (16.7MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "20MG/2.4ML (8.33MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "15MG/0.5ML (15MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "20MG/2.4ML (8.33MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "15MG/0.5ML (15MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/0.5ML (10MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/0.5ML (10MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "5MG/0.5ML (5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/2.4ML (4.17MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "50MG/2.4ML (20.8MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "7.5MG/0.5ML (7.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "50MG/2.4ML (20.8MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "30MG/2.4ML (12.5MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "2.5MG/0.5ML (2.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO KWIKPEN",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "30MG/2.4ML (12.5MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "10MG/2.4ML (4.17MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "12.5MG/0.5ML (12.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "12.5MG/0.5ML (12.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "7.5MG/0.5ML (7.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "MOUNJARO (AUTOINJECTOR)",
+        "active_ingredients": [
+          {
+            "name": "TIRZEPATIDE",
+            "strength": "2.5MG/0.5ML (2.5MG/0.5ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220513",
+    "sponsor": "ELI LILLY AND CO",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
+  },
+  {
     "id": "ANDA214516-1",
     "application_number": "ANDA214516",
     "products": [
@@ -9196,6 +9799,64 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA214998-1",
+    "application_number": "NDA214998",
+    "products": [
+      {
+        "brand_name": "CAMZYOS",
+        "active_ingredients": [
+          {
+            "name": "MAVACAMTEN",
+            "strength": "2.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CAMZYOS",
+        "active_ingredients": [
+          {
+            "name": "MAVACAMTEN",
+            "strength": "15MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CAMZYOS",
+        "active_ingredients": [
+          {
+            "name": "MAVACAMTEN",
+            "strength": "5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CAMZYOS",
+        "active_ingredients": [
+          {
+            "name": "MAVACAMTEN",
+            "strength": "1MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CAMZYOS",
+        "active_ingredients": [
+          {
+            "name": "MAVACAMTEN",
+            "strength": "10MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220428",
+    "sponsor": "BRISTOL",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
   },
   {
     "id": "NDA215390-1",
@@ -10126,6 +10787,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-23T09:40:31.082820+00:00"
+  },
+  {
+    "id": "ANDA212943-1",
+    "application_number": "ANDA212943",
+    "products": [
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "TOFACITINIB CITRATE",
+        "active_ingredients": [
+          {
+            "name": "TOFACITINIB CITRATE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210601",
+    "sponsor": "AJANTA PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
   },
   {
     "id": "ANDA213248-1",
@@ -13540,6 +14232,32 @@
     "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
+    "id": "BLA208583-1",
+    "application_number": "BLA208583",
+    "products": [
+      {
+        "brand_name": "XULTOPHY 100/3.6",
+        "active_ingredients": [
+          {
+            "name": "INSULIN DEGLUDEC",
+            "strength": "300 UNITS/3ML"
+          },
+          {
+            "name": "LIRAGLUTIDE",
+            "strength": "10.8MG/3ML (100 UNITS/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20161121",
+    "sponsor": "NOVO",
+    "classification": "Type 4 - New Combination",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
+  },
+  {
     "id": "NDA208464-1",
     "application_number": "NDA208464",
     "products": [
@@ -14094,6 +14812,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "ANDA204239-1",
+    "application_number": "ANDA204239",
+    "products": [
+      {
+        "brand_name": "LINEZOLID",
+        "active_ingredients": [
+          {
+            "name": "LINEZOLID",
+            "strength": "600MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20151221",
+    "sponsor": "HETERO LABS LTD V",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
   },
   {
     "id": "ANDA201406-1",
@@ -16640,6 +17380,121 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
+  },
+  {
+    "id": "BLA022523-1",
+    "application_number": "BLA022523",
+    "products": [
+      {
+        "brand_name": "PANCREAZE",
+        "active_ingredients": [
+          {
+            "name": "PANCRELIPASE (AMYLASE",
+            "strength": "149,900USP UNITS"
+          },
+          {
+            "name": "LIPASE",
+            "strength": "37,000USP UNITS"
+          },
+          {
+            "name": "PROTEASE)",
+            "strength": "97,300USP UNITS"
+          }
+        ]
+      },
+      {
+        "brand_name": "PANCREAZE",
+        "active_ingredients": [
+          {
+            "name": "PANCRELIPASE (AMYLASE",
+            "strength": "98,400USP UNITS"
+          },
+          {
+            "name": "LIPASE",
+            "strength": "16,800USP UNITS"
+          },
+          {
+            "name": "PROTEASE)",
+            "strength": "56,800USP UNITS"
+          }
+        ]
+      },
+      {
+        "brand_name": "PANCREAZE",
+        "active_ingredients": [
+          {
+            "name": "PANCRELIPASE (AMYLASE",
+            "strength": "24,600USP UNITS"
+          },
+          {
+            "name": "LIPASE",
+            "strength": "4,200USP UNITS"
+          },
+          {
+            "name": "PROTEASE)",
+            "strength": "14,200USP UNITS"
+          }
+        ]
+      },
+      {
+        "brand_name": "PANCREAZE",
+        "active_ingredients": [
+          {
+            "name": "PANCRELIPASE (AMYLASE",
+            "strength": "15,200USP UNITS"
+          },
+          {
+            "name": "LIPASE",
+            "strength": "2,600USP UNITS"
+          },
+          {
+            "name": "PROTEASE)",
+            "strength": "8,800USP UNITS"
+          }
+        ]
+      },
+      {
+        "brand_name": "PANCREAZE",
+        "active_ingredients": [
+          {
+            "name": "PANCRELIPASE (AMYLASE",
+            "strength": "83,900USP UNITS"
+          },
+          {
+            "name": "LIPASE",
+            "strength": "21,000USP UNITS"
+          },
+          {
+            "name": "PROTEASE)",
+            "strength": "54,700USP UNITS"
+          }
+        ]
+      },
+      {
+        "brand_name": "PANCREAZE",
+        "active_ingredients": [
+          {
+            "name": "PANCRELIPASE (AMYLASE",
+            "strength": "61,500USP UNITS"
+          },
+          {
+            "name": "LIPASE",
+            "strength": "10,500USP UNITS"
+          },
+          {
+            "name": "PROTEASE)",
+            "strength": "35,500USP UNITS"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20100412",
+    "sponsor": "VIVUS INC",
+    "classification": "Type 7 - Drug Already Marketed without Approved NDA",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-24T09:56:53.254263+00:00"
   },
   {
     "id": "ANDA090764-1",
