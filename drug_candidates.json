@@ -10930,6 +10930,55 @@
     "discovered_at": "2026-11-18T03:50:12.693255+00:00"
   },
   {
+    "id": "ANDA214790-1",
+    "application_number": "ANDA214790",
+    "products": [
+      {
+        "brand_name": "SERTRALINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "SERTRALINE HYDROCHLORIDE",
+            "strength": "EQ 75MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SERTRALINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "SERTRALINE HYDROCHLORIDE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SERTRALINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "SERTRALINE HYDROCHLORIDE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SERTRALINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "SERTRALINE HYDROCHLORIDE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210503",
+    "sponsor": "ASCENT PHARMS INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-25T09:58:55.729905+00:00"
+  },
+  {
     "id": "BLA761196-1",
     "application_number": "BLA761196",
     "products": [
@@ -13527,6 +13576,55 @@
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
   },
   {
+    "id": "ANDA204776-1",
+    "application_number": "ANDA204776",
+    "products": [
+      {
+        "brand_name": "CELECOXIB",
+        "active_ingredients": [
+          {
+            "name": "CELECOXIB",
+            "strength": "400MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CELECOXIB",
+        "active_ingredients": [
+          {
+            "name": "CELECOXIB",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CELECOXIB",
+        "active_ingredients": [
+          {
+            "name": "CELECOXIB",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "CELECOXIB",
+        "active_ingredients": [
+          {
+            "name": "CELECOXIB",
+            "strength": "50MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20180430",
+    "sponsor": "MICRO LABS",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-25T09:58:55.729905+00:00"
+  },
+  {
     "id": "BLA761067-1",
     "application_number": "BLA761067",
     "products": [
@@ -15154,6 +15252,55 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-09T16:04:57.719055+00:00"
+  },
+  {
+    "id": "BLA125469-1",
+    "application_number": "BLA125469",
+    "products": [
+      {
+        "brand_name": "TRULICITY",
+        "active_ingredients": [
+          {
+            "name": "DULAGLUTIDE",
+            "strength": "4.5MG/0.5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "TRULICITY",
+        "active_ingredients": [
+          {
+            "name": "DULAGLUTIDE",
+            "strength": "1.5MG/0.5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "TRULICITY",
+        "active_ingredients": [
+          {
+            "name": "DULAGLUTIDE",
+            "strength": "3MG/0.5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "TRULICITY",
+        "active_ingredients": [
+          {
+            "name": "DULAGLUTIDE",
+            "strength": "0.75MG/0.5ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20140918",
+    "sponsor": "ELI LILLY AND CO",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-25T09:58:55.729905+00:00"
   },
   {
     "id": "ANDA204314-1",
