@@ -13725,6 +13725,82 @@
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
   },
   {
+    "id": "NDA209637-1",
+    "application_number": "NDA209637",
+    "products": [
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "8MG/3ML (2.68MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "2MG/1.5ML (1.34MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "0.5MG/0.5ML (0.5MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "2MG/3ML (0.68MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "4MG/3ML (1.34MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "1MG/0.5ML (1MG/0.5ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "OZEMPIC",
+        "active_ingredients": [
+          {
+            "name": "SEMAGLUTIDE",
+            "strength": "0.25MG/0.5ML (0.25MG/0.5ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20171205",
+    "sponsor": "NOVO",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-26T09:31:00.173297+00:00"
+  },
+  {
     "id": "NDA209501-1",
     "application_number": "NDA209501",
     "products": [
@@ -15230,6 +15306,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
+  },
+  {
+    "id": "NDA206321-1",
+    "application_number": "NDA206321",
+    "products": [
+      {
+        "brand_name": "SAXENDA",
+        "active_ingredients": [
+          {
+            "name": "LIRAGLUTIDE",
+            "strength": "18MG/3ML (6MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20141223",
+    "sponsor": "NOVO",
+    "classification": "Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-26T09:31:00.173297+00:00"
   },
   {
     "id": "ANDA203005-1",
