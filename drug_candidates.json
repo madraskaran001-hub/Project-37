@@ -1,5 +1,27 @@
 [
   {
+    "id": "ANDA217976-1",
+    "application_number": "ANDA217976",
+    "products": [
+      {
+        "brand_name": "ESKETAMINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "ESKETAMINE HYDROCHLORIDE",
+            "strength": "EQ 28MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261221",
+    "sponsor": "HIKMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "NDA218328-1",
     "application_number": "NDA218328",
     "products": [],
@@ -10,6 +32,197 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-24T09:56:53.254263+00:00"
+  },
+  {
+    "id": "ANDA210987-1",
+    "application_number": "ANDA210987",
+    "products": [
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261218",
+    "sponsor": "HETERO LABS LTD V",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "ANDA219311-1",
+    "application_number": "ANDA219311",
+    "products": [
+      {
+        "brand_name": "LACTULOSE",
+        "active_ingredients": [
+          {
+            "name": "LACTULOSE",
+            "strength": "10GM/15ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261218",
+    "sponsor": "BAJAJ",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "ANDA211066-1",
+    "application_number": "ANDA211066",
+    "products": [
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 15MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261218",
+    "sponsor": "ALEMBIC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "ANDA211085-1",
+    "application_number": "ANDA211085",
+    "products": [
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 15MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VORTIOXETINE HYDROBROMIDE",
+        "active_ingredients": [
+          {
+            "name": "VORTIOXETINE HYDROBROMIDE",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261218",
+    "sponsor": "CIPLA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "NDA221027-1",
+    "application_number": "NDA221027",
+    "products": [
+      {
+        "brand_name": "LOHYPTO",
+        "active_ingredients": [
+          {
+            "name": "LORUNDROSTAT",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "LOHYPTO",
+        "active_ingredients": [
+          {
+            "name": "LORUNDROSTAT",
+            "strength": "25MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261218",
+    "sponsor": "MINERALYS THERAPEUTICS INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "ANDA220918-1",
@@ -7064,6 +7277,37 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA206697-1",
+    "application_number": "ANDA206697",
+    "products": [
+      {
+        "brand_name": "EXENATIDE SYNTHETIC",
+        "active_ingredients": [
+          {
+            "name": "EXENATIDE SYNTHETIC",
+            "strength": "300MCG/1.2ML (250MCG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "EXENATIDE SYNTHETIC",
+        "active_ingredients": [
+          {
+            "name": "EXENATIDE SYNTHETIC",
+            "strength": "600MCG/2.4ML (250MCG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20241119",
+    "sponsor": "AMNEAL",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "BLA761365-1",
     "application_number": "BLA761365",
     "products": [
@@ -7477,6 +7721,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-08T14:00:33.075620+00:00"
+  },
+  {
+    "id": "BLA761333-1",
+    "application_number": "BLA761333",
+    "products": [
+      {
+        "brand_name": "BKEMV",
+        "active_ingredients": [
+          {
+            "name": "ECULIZUMAB-AEEB",
+            "strength": "300MG/30ML(10MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20240528",
+    "sponsor": "AMGEN INC",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "ANDA217193-1",
@@ -9233,6 +9499,55 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "BLA761263-1",
+    "application_number": "BLA761263",
+    "products": [
+      {
+        "brand_name": "LUNSUMIO VELO",
+        "active_ingredients": [
+          {
+            "name": "MOSUNETUZUMAB-AXGB",
+            "strength": "5MG/0.5ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "LUNSUMIO",
+        "active_ingredients": [
+          {
+            "name": "MOSUNETUZUMAB-AXGB",
+            "strength": "1MG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "LUNSUMIO VELO",
+        "active_ingredients": [
+          {
+            "name": "MOSUNETUZUMAB-AXGB",
+            "strength": "45MG/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "LUNSUMIO",
+        "active_ingredients": [
+          {
+            "name": "MOSUNETUZUMAB-AXGB",
+            "strength": "30MG/30ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20221222",
+    "sponsor": "GENENTECH INC",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "BLA761255-1",
     "application_number": "BLA761255",
     "products": [
@@ -9484,6 +9799,55 @@
     "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
+    "id": "NDA213953-1",
+    "application_number": "NDA213953",
+    "products": [
+      {
+        "brand_name": "KYZATREX",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE UNDECANOATE",
+            "strength": "200MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "KYZATREX",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE UNDECANOATE",
+            "strength": "100MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "KYZATREX",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE UNDECANOATE",
+            "strength": "50MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "KYZATREX",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE UNDECANOATE",
+            "strength": "150MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220727",
+    "sponsor": "MARIUS",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "BLA761262-1",
     "application_number": "BLA761262",
     "products": [
@@ -9504,6 +9868,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA216318-1",
+    "application_number": "NDA216318",
+    "products": [
+      {
+        "brand_name": "AZMIRO",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE CYPIONATE",
+            "strength": "200MG/ML (200MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220602",
+    "sponsor": "AZURITY",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "ANDA214680-1",
@@ -10666,6 +11052,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-21T03:45:55.434379+00:00"
+  },
+  {
+    "id": "NDA212035-1",
+    "application_number": "NDA212035",
+    "products": [
+      {
+        "brand_name": "ARGATROBAN IN SODIUM CHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "ARGATROBAN",
+            "strength": "50MG/50ML (1MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20210607",
+    "sponsor": "ACCORD HLTHCARE",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "NDA215256-1",
@@ -14636,6 +15044,104 @@
     "discovered_at": "2026-12-02T05:00:22.553536+00:00"
   },
   {
+    "id": "ANDA079169-1",
+    "application_number": "ANDA079169",
+    "products": [
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 40MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160719",
+    "sponsor": "SUN PHARM",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "ANDA079170-1",
+    "application_number": "ANDA079170",
+    "products": [
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 40MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160719",
+    "sponsor": "AUROBINDO PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "ANDA205220-1",
     "application_number": "ANDA205220",
     "products": [
@@ -14944,6 +15450,166 @@
     "discovered_at": "2026-12-22T09:55:05.150633+00:00"
   },
   {
+    "id": "ANDA206340-1",
+    "application_number": "ANDA206340",
+    "products": [
+      {
+        "brand_name": "DEXTROAMP SACCHARATE, AMP ASPARTATE, DEXTROAMP SULFATE AND AMP SULFATE",
+        "active_ingredients": [
+          {
+            "name": "AMPHETAMINE ASPARTATE",
+            "strength": "5MG"
+          },
+          {
+            "name": "AMPHETAMINE SULFATE",
+            "strength": "5MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SACCHARATE",
+            "strength": "5MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SULFATE",
+            "strength": "5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "DEXTROAMP SACCHARATE, AMP ASPARTATE, DEXTROAMP SULFATE AND AMP SULFATE",
+        "active_ingredients": [
+          {
+            "name": "AMPHETAMINE ASPARTATE",
+            "strength": "3.125MG"
+          },
+          {
+            "name": "AMPHETAMINE SULFATE",
+            "strength": "3.125MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SACCHARATE",
+            "strength": "3.125MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SULFATE",
+            "strength": "3.125MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "DEXTROAMP SACCHARATE, AMP ASPARTATE, DEXTROAMP SULFATE AND AMP SULFATE",
+        "active_ingredients": [
+          {
+            "name": "AMPHETAMINE ASPARTATE",
+            "strength": "1.875MG"
+          },
+          {
+            "name": "AMPHETAMINE SULFATE",
+            "strength": "1.875MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SACCHARATE",
+            "strength": "1.875MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SULFATE",
+            "strength": "1.875MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "DEXTROAMP SACCHARATE, AMP ASPARTATE, DEXTROAMP SULFATE AND AMP SULFATE",
+        "active_ingredients": [
+          {
+            "name": "AMPHETAMINE ASPARTATE",
+            "strength": "7.5MG"
+          },
+          {
+            "name": "AMPHETAMINE SULFATE",
+            "strength": "7.5MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SACCHARATE",
+            "strength": "7.5MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SULFATE",
+            "strength": "7.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "DEXTROAMP SACCHARATE, AMP ASPARTATE, DEXTROAMP SULFATE AND AMP SULFATE",
+        "active_ingredients": [
+          {
+            "name": "AMPHETAMINE ASPARTATE",
+            "strength": "3.75MG"
+          },
+          {
+            "name": "AMPHETAMINE SULFATE",
+            "strength": "3.75MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SACCHARATE",
+            "strength": "3.75MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SULFATE",
+            "strength": "3.75MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "DEXTROAMP SACCHARATE, AMP ASPARTATE, DEXTROAMP SULFATE AND AMP SULFATE",
+        "active_ingredients": [
+          {
+            "name": "AMPHETAMINE ASPARTATE",
+            "strength": "2.5MG"
+          },
+          {
+            "name": "AMPHETAMINE SULFATE",
+            "strength": "2.5MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SACCHARATE",
+            "strength": "2.5MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SULFATE",
+            "strength": "2.5MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "DEXTROAMP SACCHARATE, AMP ASPARTATE, DEXTROAMP SULFATE AND AMP SULFATE",
+        "active_ingredients": [
+          {
+            "name": "AMPHETAMINE ASPARTATE",
+            "strength": "1.25MG"
+          },
+          {
+            "name": "AMPHETAMINE SULFATE",
+            "strength": "1.25MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SACCHARATE",
+            "strength": "1.25MG"
+          },
+          {
+            "name": "DEXTROAMPHETAMINE SULFATE",
+            "strength": "1.25MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20160205",
+    "sponsor": "ACTAVIS ELIZABETH",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "ANDA205035-1",
     "application_number": "ANDA205035",
     "products": [
@@ -15091,6 +15757,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-28T03:50:27.720296+00:00"
+  },
+  {
+    "id": "NDA022526-1",
+    "application_number": "NDA022526",
+    "products": [
+      {
+        "brand_name": "ADDYI",
+        "active_ingredients": [
+          {
+            "name": "FLIBANSERIN",
+            "strength": "100MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20150818",
+    "sponsor": "SPROUT PHARMS",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "NDA207620-1",
@@ -15432,6 +16120,37 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA204399-1",
+    "application_number": "NDA204399",
+    "products": [
+      {
+        "brand_name": "VOGELXO",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE",
+            "strength": "12.5MG/1.25GM ACTUATION"
+          }
+        ]
+      },
+      {
+        "brand_name": "VOGELXO",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE",
+            "strength": "50MG/5GM PACKET"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20140604",
+    "sponsor": "UPSHER SMITH LABS",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "NDA206352-1",
     "application_number": "NDA206352",
     "products": [
@@ -15562,6 +16281,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "NDA022219-1",
+    "application_number": "NDA022219",
+    "products": [
+      {
+        "brand_name": "AVEED",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE UNDECANOATE",
+            "strength": "750MG/3ML (250MG/ML)"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20140305",
+    "sponsor": "KEENOVA",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "ANDA203761-1",
@@ -17363,6 +18104,28 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "NDA021463-1",
+    "application_number": "NDA021463",
+    "products": [
+      {
+        "brand_name": "FORTESTA",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE",
+            "strength": "10MG/0.5GM ACTUATION **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20101229",
+    "sponsor": "KEENOVA",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "ANDA076298-1",
     "application_number": "ANDA076298",
     "products": [
@@ -17467,6 +18230,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
+  },
+  {
+    "id": "ANDA090506-1",
+    "application_number": "ANDA090506",
+    "products": [
+      {
+        "brand_name": "MOMETASONE FUROATE",
+        "active_ingredients": [
+          {
+            "name": "MOMETASONE FUROATE",
+            "strength": "0.1%"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20100809",
+    "sponsor": "GLENMARK PHARMS LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "ANDA079106-1",
@@ -18070,6 +18855,86 @@
     "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
+    "id": "ANDA076847-1",
+    "application_number": "ANDA076847",
+    "products": [
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20090810",
+    "sponsor": "DR REDDYS LABS INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "ANDA077744-1",
+    "application_number": "ANDA077744",
+    "products": [
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 100MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 25MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "SUMATRIPTAN SUCCINATE",
+        "active_ingredients": [
+          {
+            "name": "SUMATRIPTAN SUCCINATE",
+            "strength": "EQ 50MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20090810",
+    "sponsor": "MYLAN",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "NDA021918-1",
     "application_number": "NDA021918",
     "products": [
@@ -18312,6 +19177,58 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-03T05:03:17.360813+00:00"
+  },
+  {
+    "id": "ANDA078899-1",
+    "application_number": "ANDA078899",
+    "products": [
+      {
+        "brand_name": "BROMOCRIPTINE MESYLATE",
+        "active_ingredients": [
+          {
+            "name": "BROMOCRIPTINE MESYLATE",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20080730",
+    "sponsor": "ZYDUS PHARMS USA INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "ANDA077355-1",
+    "application_number": "ANDA077355",
+    "products": [
+      {
+        "brand_name": "FAMOTIDINE, CALCIUM CARBONATE, AND MAGNESIUM HYDROXIDE",
+        "active_ingredients": [
+          {
+            "name": "CALCIUM CARBONATE",
+            "strength": "800MG"
+          },
+          {
+            "name": "FAMOTIDINE",
+            "strength": "10MG"
+          },
+          {
+            "name": "MAGNESIUM HYDROXIDE",
+            "strength": "165MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20080206",
+    "sponsor": "PERRIGO R AND D",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
     "id": "ANDA078069-1",
@@ -19795,6 +20712,28 @@
     "discovered_at": "2026-12-05T03:55:34.024006+00:00"
   },
   {
+    "id": "ANDA074631-1",
+    "application_number": "ANDA074631",
+    "products": [
+      {
+        "brand_name": "BROMOCRIPTINE MESYLATE",
+        "active_ingredients": [
+          {
+            "name": "BROMOCRIPTINE MESYLATE",
+            "strength": "EQ 2.5MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19980113",
+    "sponsor": "SANDOZ",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "NDA020834-1",
     "application_number": "NDA020834",
     "products": [
@@ -20436,6 +21375,64 @@
     "discovered_at": "2026-11-20T03:48:22.626721+00:00"
   },
   {
+    "id": "NDA019635-1",
+    "application_number": "NDA019635",
+    "products": [
+      {
+        "brand_name": "SODIUM CHLORIDE 5% IN PLASTIC CONTAINER",
+        "active_ingredients": [
+          {
+            "name": "SODIUM CHLORIDE",
+            "strength": "5GM/100ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+        "active_ingredients": [
+          {
+            "name": "SODIUM CHLORIDE",
+            "strength": "900MG/100ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "SODIUM CHLORIDE 0.9%",
+        "active_ingredients": [
+          {
+            "name": "SODIUM CHLORIDE",
+            "strength": "90MG/10ML (9MG/ML)"
+          }
+        ]
+      },
+      {
+        "brand_name": "SODIUM CHLORIDE 3% IN PLASTIC CONTAINER",
+        "active_ingredients": [
+          {
+            "name": "SODIUM CHLORIDE",
+            "strength": "3GM/100ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+        "active_ingredients": [
+          {
+            "name": "SODIUM CHLORIDE",
+            "strength": "450MG/100ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19880309",
+    "sponsor": "B BRAUN",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
     "id": "NDA019626-1",
     "application_number": "NDA019626",
     "products": [
@@ -20681,5 +21678,27 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
+  },
+  {
+    "id": "NDA013055-1",
+    "application_number": "NDA013055",
+    "products": [
+      {
+        "brand_name": "NORFLEX",
+        "active_ingredients": [
+          {
+            "name": "ORPHENADRINE CITRATE",
+            "strength": "30MG/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19601002",
+    "sponsor": "PAI HOLDINGS PHARM",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   }
 ]
