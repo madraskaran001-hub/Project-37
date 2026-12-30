@@ -22,6 +22,28 @@
     "discovered_at": "2026-12-29T10:34:09.192162+00:00"
   },
   {
+    "id": "ANDA219811-1",
+    "application_number": "ANDA219811",
+    "products": [
+      {
+        "brand_name": "ESOMEPRAZOLE MAGNESIUM",
+        "active_ingredients": [
+          {
+            "name": "ESOMEPRAZOLE MAGNESIUM",
+            "strength": "EQ 10MG BASE/PACKET"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261221",
+    "sponsor": "AJANTA PHARMA LTD",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
+  },
+  {
     "id": "NDA218328-1",
     "application_number": "NDA218328",
     "products": [],
@@ -223,6 +245,55 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "ANDA219733-1",
+    "application_number": "ANDA219733",
+    "products": [
+      {
+        "brand_name": "ELTROMBOPAG OLAMINE",
+        "active_ingredients": [
+          {
+            "name": "ELTROMBOPAG OLAMINE",
+            "strength": "EQ 50MG ACID"
+          }
+        ]
+      },
+      {
+        "brand_name": "ELTROMBOPAG OLAMINE",
+        "active_ingredients": [
+          {
+            "name": "ELTROMBOPAG OLAMINE",
+            "strength": "EQ 12.5MG ACID"
+          }
+        ]
+      },
+      {
+        "brand_name": "ELTROMBOPAG OLAMINE",
+        "active_ingredients": [
+          {
+            "name": "ELTROMBOPAG OLAMINE",
+            "strength": "EQ 75MG ACID"
+          }
+        ]
+      },
+      {
+        "brand_name": "ELTROMBOPAG OLAMINE",
+        "active_ingredients": [
+          {
+            "name": "ELTROMBOPAG OLAMINE",
+            "strength": "EQ 25MG ACID"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261218",
+    "sponsor": "GRANULES",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
   },
   {
     "id": "ANDA220918-1",
@@ -548,6 +619,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-22T09:55:05.150633+00:00"
+  },
+  {
+    "id": "ANDA210887-1",
+    "application_number": "ANDA210887",
+    "products": [
+      {
+        "brand_name": "CLOBAZAM",
+        "active_ingredients": [
+          {
+            "name": "CLOBAZAM",
+            "strength": "2.5MG/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20261214",
+    "sponsor": "BIONPHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
   },
   {
     "id": "NDA218679-1",
@@ -6552,6 +6645,55 @@
     "discovered_at": "2026-11-14T07:31:45.699831+00:00"
   },
   {
+    "id": "ANDA206603-1",
+    "application_number": "ANDA206603",
+    "products": [
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 20MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 5MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 40MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "ROSUVASTATIN CALCIUM",
+        "active_ingredients": [
+          {
+            "name": "ROSUVASTATIN CALCIUM",
+            "strength": "EQ 10MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20250516",
+    "sponsor": "MANKIND PHARMA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
+  },
+  {
     "id": "ANDA208555-2",
     "application_number": "ANDA208555",
     "products": [
@@ -8794,6 +8936,37 @@
     "discovered_at": "2026-12-23T09:40:31.082820+00:00"
   },
   {
+    "id": "BLA761133-1",
+    "application_number": "BLA761133",
+    "products": [
+      {
+        "brand_name": "ENTYVIO",
+        "active_ingredients": [
+          {
+            "name": "VEDOLIZUMAB",
+            "strength": "300MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "ENTYVIO",
+        "active_ingredients": [
+          {
+            "name": "VEDOLIZUMAB",
+            "strength": "108MG/0.68ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20230927",
+    "sponsor": "TAKEDA PHARMS USA",
+    "classification": "Type 5 - New Formulation or New Manufacturer",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
+  },
+  {
     "id": "NDA217064-1",
     "application_number": "NDA217064",
     "products": [
@@ -9890,6 +10063,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-29T10:34:09.192162+00:00"
+  },
+  {
+    "id": "BLA761084-1",
+    "application_number": "BLA761084",
+    "products": [
+      {
+        "brand_name": "FYLNETRA",
+        "active_ingredients": [
+          {
+            "name": "PEGFILGRASTIM-PBBK",
+            "strength": "6MG/0.6ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20220526",
+    "sponsor": "KASHIV BIOSCIENCES LLC",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
   },
   {
     "id": "ANDA214680-1",
@@ -12484,6 +12679,37 @@
     "discovered_at": "2026-12-01T04:54:52.517699+00:00"
   },
   {
+    "id": "ANDA209553-1",
+    "application_number": "ANDA209553",
+    "products": [
+      {
+        "brand_name": "VALACYCLOVIR HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "VALACYCLOVIR HYDROCHLORIDE",
+            "strength": "EQ 500MG BASE"
+          }
+        ]
+      },
+      {
+        "brand_name": "VALACYCLOVIR HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "VALACYCLOVIR HYDROCHLORIDE",
+            "strength": "EQ 1GM BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20200318",
+    "sponsor": "YILING",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
+  },
+  {
     "id": "NDA211039-1",
     "application_number": "NDA211039",
     "products": [
@@ -13376,6 +13602,28 @@
     "discovered_at": "2026-12-02T05:00:22.553536+00:00"
   },
   {
+    "id": "NDA211243-1",
+    "application_number": "NDA211243",
+    "products": [
+      {
+        "brand_name": "SPRAVATO",
+        "active_ingredients": [
+          {
+            "name": "ESKETAMINE HYDROCHLORIDE",
+            "strength": "EQ 28MG BASE"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190305",
+    "sponsor": "JANSSEN PHARMS",
+    "classification": "Type 2 - New Active Ingredient",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
+  },
+  {
     "id": "ANDA206791-1",
     "application_number": "ANDA206791",
     "products": [
@@ -13436,6 +13684,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-08T14:00:33.075620+00:00"
+  },
+  {
+    "id": "BLA761112-1",
+    "application_number": "BLA761112",
+    "products": [
+      {
+        "brand_name": "CABLIVI",
+        "active_ingredients": [
+          {
+            "name": "CAPLACIZUMAB-YHDP",
+            "strength": "11MG/VIAL"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20190206",
+    "sponsor": "ABLYNX NV",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
   },
   {
     "id": "ANDA211858-1",
@@ -17092,6 +17362,46 @@
     "discovered_at": "2026-11-17T03:48:02.311481+00:00"
   },
   {
+    "id": "ANDA090720-1",
+    "application_number": "ANDA090720",
+    "products": [
+      {
+        "brand_name": "IRBESARTAN",
+        "active_ingredients": [
+          {
+            "name": "IRBESARTAN",
+            "strength": "150MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "IRBESARTAN",
+        "active_ingredients": [
+          {
+            "name": "IRBESARTAN",
+            "strength": "300MG"
+          }
+        ]
+      },
+      {
+        "brand_name": "IRBESARTAN",
+        "active_ingredients": [
+          {
+            "name": "IRBESARTAN",
+            "strength": "75MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20121012",
+    "sponsor": "WATSON LABS INC",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
+  },
+  {
     "id": "ANDA090802-1",
     "application_number": "ANDA090802",
     "products": [
@@ -20534,6 +20844,46 @@
     "discovered_at": "2026-11-26T03:53:01.180358+00:00"
   },
   {
+    "id": "NDA021015-1",
+    "application_number": "NDA021015",
+    "products": [
+      {
+        "brand_name": "ANDROGEL",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE",
+            "strength": "50MG/5GM PACKET"
+          }
+        ]
+      },
+      {
+        "brand_name": "ANDROGEL",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE",
+            "strength": "12.5MG/1.25GM ACTUATION"
+          }
+        ]
+      },
+      {
+        "brand_name": "ANDROGEL",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE",
+            "strength": "25MG/2.5GM PACKET"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20000228",
+    "sponsor": "BESINS HLTHCARE",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
+  },
+  {
     "id": "NDA020872-1",
     "application_number": "NDA020872",
     "products": [
@@ -20904,6 +21254,37 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-12T17:50:58.154700+00:00"
+  },
+  {
+    "id": "ANDA074549-1",
+    "application_number": "ANDA074549",
+    "products": [
+      {
+        "brand_name": "KETAMINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "KETAMINE HYDROCHLORIDE",
+            "strength": "EQ 50MG BASE/ML"
+          }
+        ]
+      },
+      {
+        "brand_name": "KETAMINE HYDROCHLORIDE",
+        "active_ingredients": [
+          {
+            "name": "KETAMINE HYDROCHLORIDE",
+            "strength": "EQ 100MG BASE/ML"
+          }
+        ]
+      }
+    ],
+    "approval_date": "19960627",
+    "sponsor": "HOSPIRA",
+    "classification": "",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2026-12-30T10:24:56.278281+00:00"
   },
   {
     "id": "NDA020380-1",
