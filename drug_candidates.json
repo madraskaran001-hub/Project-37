@@ -16443,6 +16443,28 @@
     "discovered_at": "2026-11-25T03:55:50.989577+00:00"
   },
   {
+    "id": "BLA125476-1",
+    "application_number": "BLA125476",
+    "products": [
+      {
+        "brand_name": "ENTYVIO",
+        "active_ingredients": [
+          {
+            "name": "VEDOLIZUMAB",
+            "strength": "300MG"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20140520",
+    "sponsor": "TAKEDA PHARMS USA",
+    "classification": "Type 1 - New Molecular Entity",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2027-01-01T10:47:49.489060+00:00"
+  },
+  {
     "id": "ANDA202392-1",
     "application_number": "ANDA202392",
     "products": [
@@ -20248,6 +20270,28 @@
     "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
     "review_status": "pending",
     "discovered_at": "2026-12-19T08:57:21.803022+00:00"
+  },
+  {
+    "id": "NDA021454-1",
+    "application_number": "NDA021454",
+    "products": [
+      {
+        "brand_name": "TESTIM",
+        "active_ingredients": [
+          {
+            "name": "TESTOSTERONE",
+            "strength": "50MG/5GM PACKET"
+          }
+        ]
+      }
+    ],
+    "approval_date": "20021031",
+    "sponsor": "KEENOVA",
+    "classification": "Type 3 - New Dosage Form",
+    "source": "FDA Drugs@FDA",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "review_status": "pending",
+    "discovered_at": "2027-01-01T10:47:49.489060+00:00"
   },
   {
     "id": "ANDA075416-1",
